@@ -52,8 +52,8 @@
     vertical.addEventListener("change", updateOrientation, { signal: abort.signal });
     let active = 0;
     let rendered = false;
-    let trigger = null;
     let context = null;
+    let motionMedia = null;
     let visible = false;
     let hovering = false;
     let autoPaused = reduced.matches;
@@ -98,7 +98,6 @@
 
     function select(index, fromControl) {
       const destination = Math.max(0, Math.min(CARDS.length - 1, index));
-      const direction = destination > active ? 1 : -1;
       const changed = destination !== active;
       if (!changed && rendered && !fromControl) return;
       rendered = true;
@@ -131,17 +130,13 @@
       previous.disabled = active === 0;
       next.disabled = active === CARDS.length - 1;
       if (changed && !reduced.matches && window.gsap) {
+        // Animate only the content, leaving the document and scroll position stable.
         window.gsap.fromTo([title, body, detail],
-          { opacity: 0, y: 16 * direction },
-          { opacity: 1, y: 0, duration: .5, stagger: .04, ease: "power3.out", overwrite: true });
+          { opacity: .35, y: 8 },
+          { opacity: 1, y: 0, duration: .45, stagger: .035, ease: "power2.out", overwrite: true });
         window.gsap.fromTo(image,
-          { opacity: .4, x: 24 * direction, scale: 1.04 },
-          { opacity: 1, x: 0, scale: 1, duration: .7, ease: "power3.out", overwrite: true });
-      }
-      if (fromControl && trigger && trigger.isActive) {
-        const progress = (active + .5) / CARDS.length;
-        window.scrollTo({ top: trigger.start + (trigger.end - trigger.start) * progress, behavior: "auto" });
-        trigger.update();
+          { opacity: .65 },
+          { opacity: 1, duration: .45, ease: "power2.out", overwrite: true });
       }
     }
 
@@ -171,40 +166,37 @@
       gsap.registerPlugin(window.ScrollTrigger);
       context = gsap.context(() => {
         gsap.fromTo(section.querySelector(".wwd-head"),
-          { opacity: .4, y: 45 },
-          { opacity: 1, y: 0, ease: "none",
-            scrollTrigger: { trigger: section, start: "top bottom", end: "top 20%", scrub: .5 } });
-        gsap.fromTo(image,
-          { scale: 1.18, opacity: .55 },
-          { scale: 1, opacity: 1, ease: "none",
-            scrollTrigger: { trigger: section, start: "top bottom", end: "top top", scrub: .5 } });
-        gsap.fromTo(section.querySelector(".wwd-rail"),
-          { opacity: .3, x: -38 },
-          { opacity: 1, x: 0, ease: "none", scrollTrigger: { trigger: section, start: "top 90%", end: "top 15%", scrub: .7 } });
-        gsap.fromTo(panel,
-          { opacity: .35, y: 50, rotateX: 6, scale: .96 },
-          { opacity: 1, y: 0, rotateX: 0, scale: 1, ease: "none", scrollTrigger: { trigger: section, start: "top 90%", end: "top 15%", scrub: .7 } });
-        gsap.fromTo(section.querySelector(".wwd-atmosphere"),
-          { yPercent: 12, scale: .9 },
-          { yPercent: -12, scale: 1.1, ease: "none", scrollTrigger: { trigger: section, start: "top bottom", end: "bottom top", scrub: 1 } });
-        if (window.matchMedia("(min-width: 810px) and (min-height: 650px), (max-width: 809px) and (min-height: 780px)").matches) {
-          trigger = window.ScrollTrigger.create({
-            trigger: section,
-            start: "top top",
-            end: "+=320%",
-            pin: true,
-            pinSpacing: true,
-            anticipatePin: 1,
-            onUpdate(self) {
-              select(Math.min(CARDS.length - 1, Math.floor(self.progress * CARDS.length)), false);
+          { opacity: .65, y: 20 },
+          { opacity: 1, y: 0, ease: "none", scrollTrigger: {
+            trigger: section, start: "top 90%", end: "top 35%", scrub: .6
+          } });
+        gsap.fromTo([section.querySelector(".wwd-rail"), panel],
+          { opacity: .7, y: 22 },
+          { opacity: 1, y: 0, stagger: .06, ease: "none", scrollTrigger: {
+            trigger: section, start: "top 85%", end: "top 20%", scrub: .7
+          } });
+        // Pin only when the entire section fits. Short viewports and touch layouts
+        // retain native scrolling, so content can never become trapped off-screen.
+        motionMedia = gsap.matchMedia();
+        motionMedia.add("(min-width: 810px) and (min-height: 600px)", () => {
+          if (section.offsetHeight > window.innerHeight + 2) return;
+          section.classList.add("wwd-has-story");
+          let lastChapter = -1;
+          const progress = { value: 0 };
+          gsap.to(progress, {
+            value: 1, ease: "none",
+            scrollTrigger: { trigger: section, start: "top top", end: "+=220%", pin: true, pinSpacing: true, scrub: .5, anticipatePin: 1, invalidateOnRefresh: true },
+            onUpdate() {
+              section.style.setProperty("--wwd-scroll", progress.value);
+              const chapter = Math.min(CARDS.length - 1, Math.floor(progress.value * CARDS.length));
+              if (chapter !== lastChapter) {
+                lastChapter = chapter;
+                select(chapter, false);
+              }
             }
           });
-        } else {
-          gsap.fromTo(section.querySelector(".wwd-stage"),
-            { y: 45, opacity: .4 },
-            { y: 0, opacity: 1, ease: "none",
-              scrollTrigger: { trigger: section, start: "top 85%", end: "center 70%", scrub: .5 } });
-        }
+          return () => section.classList.remove("wwd-has-story");
+        });
       }, section);
     }
     const visibility = new IntersectionObserver(([entry]) => {
@@ -228,8 +220,8 @@
       clearInterval(autoplay);
       visibility.disconnect();
       abort.abort();
+      if (motionMedia) motionMedia.revert();
       if (context) context.revert();
-      if (trigger) trigger.kill();
       currentSection = null;
     };
     if (window.ScrollTrigger) window.ScrollTrigger.refresh();
