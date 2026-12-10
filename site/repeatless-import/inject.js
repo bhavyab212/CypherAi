@@ -14,6 +14,40 @@
   let intro2Html = null;
   let reinjectedOnce = false;
 
+  function recentWorkTarget() {
+    return /^\/m(\/|$)/.test(window.location.pathname) ? "/m/work/" : "/work/";
+  }
+
+  function relocateRecentWorkShowcase() {
+    const showcaseEl = document.querySelector(".framer-cyj4wy");
+    const workEl = document.getElementById("work") || document.querySelector(".framer-cny4qx");
+    if (showcaseEl && workEl && workEl.parentNode && showcaseEl.parentNode === workEl.parentNode) {
+      if (showcaseEl.nextElementSibling !== workEl) {
+        workEl.parentNode.insertBefore(showcaseEl, workEl);
+      }
+    }
+    if (showcaseEl) {
+      const target = recentWorkTarget();
+      showcaseEl.querySelectorAll(".framer-1jb1ak6-container a[href]").forEach((a) => {
+        if (a.getAttribute("href") !== target) {
+          a.setAttribute("href", target);
+        }
+      });
+    }
+  }
+
+  if (!window.__cypherRecentWorkClickBound) {
+    window.__cypherRecentWorkClickBound = true;
+    document.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const link = e.target && e.target.closest ? e.target.closest(".framer-cyj4wy .framer-1jb1ak6-container a[href]") : null;
+      if (!link) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      window.location.href = recentWorkTarget();
+    }, true);
+  }
+
   function place(markup, antimetalMarkup, whatWeDoMarkup, intro2Markup) {
     const processEl = document.getElementById("process");
     if (processEl && processEl.parentNode) {
@@ -36,6 +70,8 @@
     if (introEl && introEl.parentNode) {
       introEl.insertAdjacentHTML("beforebegin", intro2Markup);
     }
+
+    relocateRecentWorkShowcase();
 
     // GSAP pin-spacers must be created in the same top-to-bottom order the
     // sections actually appear in the document. WhatWeDo sits above Solutions
@@ -244,8 +280,8 @@
     // Fonts/late-decoding images finishing after the initial refresh can
     // still shift section heights slightly; a couple of follow-up refreshes
     // keep every pin-spacer's reserved scroll distance matched to the DOM.
-    setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); initAboutSection(); }, 1200);
-    setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); initAboutSection(); }, 3000);
+    setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); initAboutSection(); relocateRecentWorkShowcase(); }, 1200);
+    setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); initAboutSection(); relocateRecentWorkShowcase(); }, 3000);
 
     // initAboutSection() rewrites container innerHTML, so calling it straight
     // from this callback re-triggered the very observer that invoked it — a
@@ -263,6 +299,7 @@
           aboutQueued = false;
           aboutPasses += 1;
           initAboutSection();
+          relocateRecentWorkShowcase();
         }, 250);
       }
       if (reinjectedOnce) return;

@@ -1,18 +1,4 @@
 (function () {
-  const ICONS = {
-    barChart3: '<path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/>',
-    gitBranch: '<line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/>',
-    bot: '<path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/>',
-    sparkles: '<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/>',
-    zap: '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
-    trendingUp: '<polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>',
-    link2: '<path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" y1="12" x2="16" y2="12"/>',
-    arrowDownRight: '<path d="M7 7v10h10"/><path d="M17 7 7 17"/>',
-  };
-  function icon(name) {
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + "</svg>";
-  }
-
   const CARDS = [
     { icon: "barChart3", title: "Proven Results", body: "Measured gains from practical automation builds", label: "Proven\nResults", detail: "Real impact for real businesses. Clients across the USA, Canada, and India have reduced manual work, accelerated lead response, and cut operational costs with custom automation." },
     { icon: "gitBranch", title: "n8n Automation", body: "Connected workflows that remove repetitive work", label: "n8n\nAutomation", detail: "Custom automation, maximum efficiency. I design powerful workflows from CRMs to SaaS tools, integrating n8n with Sheets, GHL, Slack, WhatsApp, and more." },
@@ -23,214 +9,229 @@
     { icon: "link2", title: "Seamless APIs", body: "Bridging software silos to unify your tech stack", label: "Seamless\nAPIs", detail: "No more disjointed tools. We build custom API connectors to ensure your CRM, marketing platforms, and internal databases communicate flawlessly in real-time." },
   ];
 
-  const THEMES = [
-    {
-      accent: "#10B981",       // 01 Proven Results - Emerald
-      accentLight: "#34D399",
-      glow: "rgba(16, 185, 129, 0.32)",
-      glowBg: "#051f18",
-      stop1: "#072018",
-      stop2: "#03100c",
-    },
-    {
-      accent: "#8B5CF6",       // 02 n8n Automation - Electric Violet
-      accentLight: "#A78BFA",
-      glow: "rgba(139, 92, 246, 0.32)",
-      glowBg: "#130a26",
-      stop1: "#1a0f33",
-      stop2: "#0c0618",
-    },
-    {
-      accent: "#06B6D4",       // 03 Consultant Approach - Cyan Blue
-      accentLight: "#38BDF8",
-      glow: "rgba(6, 182, 212, 0.32)",
-      glowBg: "#041a22",
-      stop1: "#09242d",
-      stop2: "#030e12",
-    },
-    {
-      accent: "#D946EF",       // 04 AI Integration - Neon Magenta
-      accentLight: "#F0ABFC",
-      glow: "rgba(217, 70, 239, 0.32)",
-      glowBg: "#220729",
-      stop1: "#2b0a33",
-      stop2: "#120317",
-    },
-    {
-      accent: "#F59E0B",       // 05 Workflow Optimization - Amber Gold
-      accentLight: "#FDE047",
-      glow: "rgba(245, 158, 11, 0.32)",
-      glowBg: "#221404",
-      stop1: "#2c1c06",
-      stop2: "#130a02",
-    },
-    {
-      accent: "#14B8A6",       // 06 Continuous Scaling - Teal Green
-      accentLight: "#5EEAD4",
-      glow: "rgba(20, 184, 166, 0.32)",
-      glowBg: "#041e1a",
-      stop1: "#072822",
-      stop2: "#02110e",
-    },
-    {
-      accent: "#6366F1",       // 07 Seamless APIs - Indigo
-      accentLight: "#A5B4FC",
-      glow: "rgba(99, 102, 241, 0.32)",
-      glowBg: "#0b0e2b",
-      stop1: "#121538",
-      stop2: "#06071a",
-    },
+
+
+  const VISUALS = [
+    ["/repeatless-import/assets/workflow_automation_diagram.png", "Example of a multi-step automation workflow"],
+    ["/repeatless-import/assets/automations/calling_agent.png", "Workflow that connects a calling agent with a calendar"],
+    ["/repeatless-import/assets/automations/sales_agent.png", "Example of an AI-assisted sales workflow"],
+    ["/repeatless-import/assets/automations/website_audit_agent.png", "Website audit workflow using AI models"],
+    ["/repeatless-import/assets/automations/coustmer_follow_up_system.png", "Example of a customer follow-up workflow"],
+    ["/repeatless-import/assets/automations/social_media_content_factory_agent.png", "Example of an automated content workflow"],
+    ["/repeatless-import/assets/automations/whatsapp_ai_agent_resturant.png", "Example of a connected WhatsApp workflow"]
   ];
 
-  function esc(s) {
-    return s.replace(/\n/g, "<br>");
-  }
-
-  function applyTheme(idx) {
-    const theme = THEMES[idx] || THEMES[0];
-    const section = document.getElementById("wwd-section");
-    if (section) {
-      section.style.setProperty("--wwd-accent", theme.accent);
-      section.style.setProperty("--wwd-accent-light", theme.accentLight);
-      section.style.setProperty("--wwd-glow", theme.glow);
-      section.style.setProperty("--wwd-glow-bg", theme.glowBg);
-    }
-
-    const stop1 = document.getElementById("wwd-stop-1");
-    const stop2 = document.getElementById("wwd-stop-2");
-    if (stop1) stop1.setAttribute("stop-color", theme.stop1);
-    if (stop2) stop2.setAttribute("stop-color", theme.stop2);
-
-    const stop1m = document.getElementById("wwd-stop-1-m");
-    const stop2m = document.getElementById("wwd-stop-2-m");
-    if (stop1m) stop1m.setAttribute("stop-color", theme.stop1);
-    if (stop2m) stop2m.setAttribute("stop-color", theme.stop2);
-  }
-
-  function render() {
-    const cardsHtml = (active) =>
-      CARDS.map(
-        (c, i) =>
-          '<div class="wwd-orbit__card' + (i === active ? " wwd-orbit__card--active" : "") + '" data-idx="' + i + '">' +
-            '<div class="wwd-orbit__card-inner">' +
-              '<div class="wwd-orbit__icon">' + icon(c.icon) + '</div>' +
-              "<h3>" + c.title + "</h3>" +
-              "<p>" + c.body + "</p>" +
-            "</div>" +
-          "</div>"
-      ).join("");
-
-    const desk = document.getElementById("wwd-cards-desktop");
-    const mob = document.getElementById("wwd-cards-mobile");
-    if (desk) desk.innerHTML = cardsHtml(0);
-    if (mob) mob.innerHTML = cardsHtml(0);
-
-    const labelsTrack = document.getElementById("wwd-labels-track");
-    if (labelsTrack) {
-      labelsTrack.innerHTML = CARDS.map(
-        (c) =>
-          '<div class="wwd-labels__item"><p><span class="wwd-labels__badge">' +
-          icon("arrowDownRight") +
-          "</span>" +
-          esc(c.label) +
-          "</p></div>"
-      ).join("");
-    }
-
-    const descTrack = document.getElementById("wwd-desc-track");
-    if (descTrack) {
-      descTrack.innerHTML = CARDS.map(
-        (c) => '<div class="wwd-desc__item"><p>' + c.detail + "</p></div>"
-      ).join("");
-    }
-
-    const descTrackM = document.getElementById("wwd-desc-track-m");
-    if (descTrackM) {
-      descTrackM.innerHTML =
-        '<div class="wwd-mobile__desc-track" style="transition: transform 0.5s ease">' +
-        CARDS.map((c) => '<p class="wwd-mobile__desc-item">' + c.detail + "</p>").join("") +
-        "</div>";
-    }
-
-    const numDigits = (id) => {
-      const el = document.getElementById(id);
-      if (el) el.innerHTML = CARDS.map((_, i) => "<span>" + (i + 1) + "</span>").join("");
-    };
-    numDigits("wwd-bignum-track");
-    numDigits("wwd-bignum-track-m");
-
-    applyTheme(0);
-  }
-
-  function initScroll() {
-    const gsap = window.gsap;
-    const ScrollTrigger = window.ScrollTrigger;
-    const section = document.getElementById("wwd-section");
-    if (!gsap || !ScrollTrigger || !section) return;
-    gsap.registerPlugin(ScrollTrigger);
-
-    const total = CARDS.length;
-    // Phones: 85% viewport per card makes the pin run 5.1 viewport-heights,
-    // which reads as an endless pinned stretch on small screens. 55% keeps
-    // the exact same card cycle in less scroll. Desktop unchanged.
-    const perCard = window.matchMedia && window.matchMedia("(max-width: 809.98px)").matches ? 55 : 85;
-    const progressBars = [document.getElementById("wwd-progress-bar"), document.getElementById("wwd-progress-bar-m")];
-    const labelsTrack = document.getElementById("wwd-labels-track");
-    const descTrack = document.getElementById("wwd-desc-track");
-    const descTrackM = document.querySelector("#wwd-desc-track-m .wwd-mobile__desc-track");
-    const bignumTracks = [document.getElementById("wwd-bignum-track"), document.getElementById("wwd-bignum-track-m")];
-    const cardSets = [document.getElementById("wwd-cards-desktop"), document.getElementById("wwd-cards-mobile")];
-
-    let lastIdx = -1;
-
-    ScrollTrigger.create({
-      trigger: section,
-      start: "top top",
-      end: "+=" + (total - 1) * perCard + "%",
-      scrub: 0.5,
-      pin: true,
-      pinSpacing: true,
-      anticipatePin: 1,
-      onUpdate: (self) => {
-        const prog = self.progress;
-        progressBars.forEach((el) => el && (el.style.width = prog * 100 + "%"));
-
-        const idx = Math.min(Math.floor(prog * total), total - 1);
-        const offset = -((idx * 100) / total) + "%";
-
-        if (labelsTrack) labelsTrack.style.transform = "translateY(" + offset + ")";
-        if (descTrack) descTrack.style.transform = "translateY(" + offset + ")";
-        if (descTrackM) descTrackM.style.transform = "translateY(" + offset + ")";
-        bignumTracks.forEach((el) => el && (el.style.transform = "translateY(" + offset + ")"));
-
-        if (idx !== lastIdx) {
-          lastIdx = idx;
-          applyTheme(idx);
-          cardSets.forEach((set) => {
-            if (!set) return;
-            set.querySelectorAll(".wwd-orbit__card").forEach((el) => {
-              el.classList.toggle("wwd-orbit__card--active", Number(el.dataset.idx) === idx);
-            });
-          });
-        }
-      },
-    });
-
-    gsap.to(".wwd-orbit-ring", {
-      strokeDashoffset: 0,
-      ease: "none",
-      scrollTrigger: {
-        trigger: section,
-        start: "top top",
-        end: "+=" + (total - 1) * perCard + "%",
-        scrub: 0.5,
-      },
-    });
-  }
+  let currentSection = null;
+  let cleanup = null;
 
   window.__rlInitWhatWeDo = function () {
-    render();
-    initScroll();
+    const section = document.getElementById("wwd-section");
+    if (!section || section === currentSection) return;
+    if (cleanup) cleanup();
+    currentSection = section;
+    const navigation = section.querySelector(".wwd-tabs");
+    const panel = section.querySelector(".wwd-display");
+    const title = section.querySelector(".wwd-copy__title");
+    const body = section.querySelector(".wwd-copy__body");
+    const detail = section.querySelector(".wwd-copy__detail");
+    const image = section.querySelector(".wwd-visual img");
+    const imageButton = section.querySelector(".wwd-visual__frame");
+    const dialog = section.querySelector(".wwd-dialog");
+    const dialogImage = dialog.querySelector("img");
+    const previous = section.querySelector(".wwd-prev");
+    const next = section.querySelector(".wwd-next");
+    const autoButton = section.querySelector(".wwd-auto");
+    const counts = section.querySelectorAll(".wwd-count, .wwd-display__count");
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const abort = new AbortController();
+    const vertical = window.matchMedia("(min-width: 810px)");
+    function updateOrientation() {
+      navigation.setAttribute("aria-orientation", vertical.matches ? "vertical" : "horizontal");
+    }
+    updateOrientation();
+    vertical.addEventListener("change", updateOrientation, { signal: abort.signal });
+    let active = 0;
+    let rendered = false;
+    let trigger = null;
+    let context = null;
+    let visible = false;
+    let hovering = false;
+    let autoPaused = reduced.matches;
+    let lastAdvance = performance.now();
+    const advanceDelay = 6500;
+
+    const tabs = CARDS.map((card, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "wwd-tab";
+      button.id = "wwd-tab-" + index;
+      button.setAttribute("role", "tab");
+      button.setAttribute("aria-controls", "wwd-feature");
+      const heading = document.createElement("span");
+      heading.className = "wwd-tab__heading";
+      const number = document.createElement("span");
+      number.className = "wwd-tab__number";
+      number.textContent = String(index + 1).padStart(2, "0");
+      number.setAttribute("aria-hidden", "true");
+      heading.textContent = card.title;
+      const summary = document.createElement("span");
+      summary.className = "wwd-tab__summary";
+      summary.textContent = card.body;
+      const progress = document.createElement("span");
+      progress.className = "wwd-tab__progress";
+      progress.setAttribute("aria-hidden", "true");
+      button.append(number, heading, summary, progress);
+      navigation.appendChild(button);
+      button.addEventListener("click", () => select(index, true), { signal: abort.signal });
+      button.addEventListener("keydown", (event) => {
+        if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End"].includes(event.key)) return;
+        event.preventDefault();
+        let destination = index;
+        if (event.key === "Home") destination = 0;
+        else if (event.key === "End") destination = CARDS.length - 1;
+        else destination = (index + (event.key === "ArrowRight" || event.key === "ArrowDown" ? 1 : -1) + CARDS.length) % CARDS.length;
+        tabs[destination].focus();
+        select(destination, true);
+      }, { signal: abort.signal });
+      return button;
+    });
+
+    function select(index, fromControl) {
+      const destination = Math.max(0, Math.min(CARDS.length - 1, index));
+      const direction = destination > active ? 1 : -1;
+      const changed = destination !== active;
+      if (!changed && rendered && !fromControl) return;
+      rendered = true;
+      active = destination;
+      lastAdvance = performance.now();
+      section.style.setProperty("--wwd-progress", "0");
+      const card = CARDS[active];
+      counts.forEach((count, i) => { count.textContent = String(active + 1).padStart(2, "0") + (i ? " — 07" : " / 07"); });
+      tabs.forEach((tab, i) => {
+        tab.setAttribute("aria-selected", String(i === active));
+        tab.tabIndex = i === active ? 0 : -1;
+      });
+      if (changed && navigation.scrollWidth > navigation.clientWidth) {
+        const tabRect = tabs[active].getBoundingClientRect();
+        const navRect = navigation.getBoundingClientRect();
+        if (tabRect.left < navRect.left || tabRect.right > navRect.right) {
+          navigation.scrollBy({
+            left: tabRect.left - navRect.left - (navRect.width - tabRect.width) / 2,
+            behavior: reduced.matches ? "auto" : "smooth",
+          });
+        }
+      }
+      panel.setAttribute("aria-labelledby", tabs[active].id);
+      panel.setAttribute("aria-live", fromControl ? "polite" : "off");
+      title.textContent = card.title;
+      body.textContent = card.body;
+      detail.textContent = card.detail;
+      if (image.getAttribute("src") !== VISUALS[active][0]) image.src = VISUALS[active][0];
+      image.alt = VISUALS[active][1];
+      previous.disabled = active === 0;
+      next.disabled = active === CARDS.length - 1;
+      if (changed && !reduced.matches && window.gsap) {
+        window.gsap.fromTo([title, body, detail],
+          { opacity: 0, y: 16 * direction },
+          { opacity: 1, y: 0, duration: .5, stagger: .04, ease: "power3.out", overwrite: true });
+        window.gsap.fromTo(image,
+          { opacity: .4, x: 24 * direction, scale: 1.04 },
+          { opacity: 1, x: 0, scale: 1, duration: .7, ease: "power3.out", overwrite: true });
+      }
+      if (fromControl && trigger && trigger.isActive) {
+        const progress = (active + .5) / CARDS.length;
+        window.scrollTo({ top: trigger.start + (trigger.end - trigger.start) * progress, behavior: "auto" });
+        trigger.update();
+      }
+    }
+
+    imageButton.addEventListener("click", () => {
+      dialogImage.src = image.src;
+      dialogImage.alt = image.alt;
+      dialog.showModal();
+    }, { signal: abort.signal });
+    dialog.querySelector(".wwd-dialog__close").addEventListener("click", () => dialog.close(), { signal: abort.signal });
+    function updateAutoplayControl() {
+      autoButton.setAttribute("aria-pressed", String(!autoPaused));
+      autoButton.textContent = autoPaused ? "Play autoplay" : "Pause autoplay";
+    }
+    updateAutoplayControl();
+    autoButton.addEventListener("click", () => {
+      autoPaused = !autoPaused;
+      lastAdvance = performance.now();
+      section.style.setProperty("--wwd-progress", "0");
+      updateAutoplayControl();
+    }, { signal: abort.signal });
+    previous.addEventListener("click", () => select(active - 1, true), { signal: abort.signal });
+    next.addEventListener("click", () => select(active + 1, true), { signal: abort.signal });
+    select(0, false);
+
+    if (!reduced.matches && window.gsap && window.ScrollTrigger) {
+      const gsap = window.gsap;
+      gsap.registerPlugin(window.ScrollTrigger);
+      context = gsap.context(() => {
+        gsap.fromTo(section.querySelector(".wwd-head"),
+          { opacity: .4, y: 45 },
+          { opacity: 1, y: 0, ease: "none",
+            scrollTrigger: { trigger: section, start: "top bottom", end: "top 20%", scrub: .5 } });
+        gsap.fromTo(image,
+          { scale: 1.18, opacity: .55 },
+          { scale: 1, opacity: 1, ease: "none",
+            scrollTrigger: { trigger: section, start: "top bottom", end: "top top", scrub: .5 } });
+        gsap.fromTo(section.querySelector(".wwd-rail"),
+          { opacity: .3, x: -38 },
+          { opacity: 1, x: 0, ease: "none", scrollTrigger: { trigger: section, start: "top 90%", end: "top 15%", scrub: .7 } });
+        gsap.fromTo(panel,
+          { opacity: .35, y: 50, rotateX: 6, scale: .96 },
+          { opacity: 1, y: 0, rotateX: 0, scale: 1, ease: "none", scrollTrigger: { trigger: section, start: "top 90%", end: "top 15%", scrub: .7 } });
+        gsap.fromTo(section.querySelector(".wwd-atmosphere"),
+          { yPercent: 12, scale: .9 },
+          { yPercent: -12, scale: 1.1, ease: "none", scrollTrigger: { trigger: section, start: "top bottom", end: "bottom top", scrub: 1 } });
+        if (window.matchMedia("(min-width: 810px) and (min-height: 650px), (max-width: 809px) and (min-height: 780px)").matches) {
+          trigger = window.ScrollTrigger.create({
+            trigger: section,
+            start: "top top",
+            end: "+=320%",
+            pin: true,
+            pinSpacing: true,
+            anticipatePin: 1,
+            onUpdate(self) {
+              select(Math.min(CARDS.length - 1, Math.floor(self.progress * CARDS.length)), false);
+            }
+          });
+        } else {
+          gsap.fromTo(section.querySelector(".wwd-stage"),
+            { y: 45, opacity: .4 },
+            { y: 0, opacity: 1, ease: "none",
+              scrollTrigger: { trigger: section, start: "top 85%", end: "center 70%", scrub: .5 } });
+        }
+      }, section);
+    }
+    const visibility = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      lastAdvance = performance.now();
+    }, { threshold: .45 });
+    visibility.observe(section);
+    [navigation, imageButton].forEach((element) => {
+      element.addEventListener("pointerenter", () => { hovering = true; }, { signal: abort.signal });
+      element.addEventListener("pointerleave", () => { hovering = false; lastAdvance = performance.now(); }, { signal: abort.signal });
+    });
+    section.addEventListener("focusout", () => { lastAdvance = performance.now(); }, { signal: abort.signal });
+    const autoplay = setInterval(() => {
+      if (!section.isConnected || !visible || document.hidden || autoPaused || hovering || navigation.contains(document.activeElement) || document.activeElement === imageButton || dialog.open) return;
+      const elapsed = performance.now() - lastAdvance;
+      section.style.setProperty("--wwd-progress", String(Math.min(elapsed / advanceDelay, 1)));
+      if (elapsed >= advanceDelay) select((active + 1) % CARDS.length, false);
+    }, 100);
+
+    cleanup = () => {
+      clearInterval(autoplay);
+      visibility.disconnect();
+      abort.abort();
+      if (context) context.revert();
+      if (trigger) trigger.kill();
+      currentSection = null;
+    };
     if (window.ScrollTrigger) window.ScrollTrigger.refresh();
   };
 })();

@@ -298,6 +298,9 @@ async function handle(request, response) {
     "ambzybpl4wq6mncuyymodchty-1fy_s3std8sdrhojs.dcndxkii.mjs",
     "wssslb-5mdmtpdf5eghamjf57h2ryfmjpu1rc8po2xc.dqkydi_y.mjs",
     "eikopqdce.js",
+    "intro2.css",
+    "intro2.js",
+    "intro2-section.html",
   ];
   const p = filePath.toLowerCase();
   const baseLower = path.basename(filePath).toLowerCase();
