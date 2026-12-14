@@ -223,7 +223,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                   K69WR0DKh: /*#__PURE__*/ _jsx(React.Fragment, {
                     children: /*#__PURE__*/ _jsx("p", {
                       children:
-                        "Yes. Our intelligent voice AI agents handle inbound and outbound calls with human-like conversation flow to qualify leads, book appointments, and answer customer questions 24/7.",
+                        "Yes. Our intelligent voice AI agents handle inbound support and scheduling calls with human-like conversation flow to route inquiries, book appointments, and answer customer questions 24/7.",
                     }),
                   }),
                   layoutId: "Ws6qEQlJZ",

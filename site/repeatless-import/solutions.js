@@ -29,16 +29,6 @@
      Interactive Card Scenarios & Blueprints
      --------------------------------------------------------- */
   const WORKFLOW_SCENARIOS = {
-    lead: {
-      label: "Lead Capture",
-      nodes: [
-        { name: "Webhook", sub: "Inbound form + UTM", ms: "18ms" },
-        { name: "AI Enrich", sub: "Clearbit + intent score", ms: "142ms" },
-        { name: "HubSpot", sub: "Create deal + assign rep", ms: "54ms" },
-        { name: "Slack Alert", sub: "#enterprise-inbound", ms: "21ms" },
-      ],
-      log: '200 OK  { lead: "enterprise", score: 94, owner: "assigned", elapsed: "235ms" }',
-    },
     invoice: {
       label: "Invoice OCR",
       nodes: [
@@ -48,6 +38,16 @@
         { name: "QuickBooks", sub: "Draft bill queued", ms: "31ms" },
       ],
       log: '200 OK  { invoice: "#INV-4092", matchedPO: true, delta: "$0.00", elapsed: "331ms" }',
+    },
+    support: {
+      label: "Support Triage",
+      nodes: [
+        { name: "Webhook", sub: "Inbound ticket + context", ms: "18ms" },
+        { name: "AI Triage", sub: "Classify + priority score", ms: "142ms" },
+        { name: "HubSpot", sub: "Route ticket + assign owner", ms: "54ms" },
+        { name: "Slack Alert", sub: "#support-escalations", ms: "21ms" },
+      ],
+      log: '200 OK  { ticket: "#TK-814", priority: 94, owner: "assigned", elapsed: "235ms" }',
     },
     pr: {
       label: "PR Triage",
@@ -63,7 +63,7 @@
 
   const VOICE_SCENARIOS = {
     inbound: {
-      label: "Inbound Lead",
+      label: "Inbound Support",
       caller: "+1 (415) 890-3412 · Maya Lin",
       lang: "EN-US · 540ms",
       turns: [
@@ -75,10 +75,10 @@
         {
           role: "Caller",
           type: "user",
-          text: "Mainly inbound lead qualification and syncing everything into HubSpot automatically.",
+          text: "Mainly 24/7 customer support triage and syncing appointment bookings into HubSpot automatically.",
         },
       ],
-      badge: "Intent: High · Thu 2:00 PM slot booked",
+      badge: "Booked: Thu 2:00 PM · Synced to CRM",
     },
     renewal: {
       label: "Renewal Reminder",
@@ -145,7 +145,7 @@
   const CRM_CHANNELS = {
     slack: {
       label: "Slack",
-      from: "#vip-prospects · Acme Corp",
+      from: "#enterprise-ops · Acme Corp",
       msg: '"Can we connect Zendesk + HubSpot across 4 regional teams before next Monday?"',
       draft: "Absolutely — our 4-region sync deploys in 5 days with full audit logs. Sent Tue 11 AM calendar invite.",
       score: "94 / 100",
@@ -161,7 +161,7 @@
       score: "88 / 100",
       owner: "AI Receptionist",
       sync: "Calendar + Sheet synced",
-      stage: "Qualified",
+      stage: "Scheduled",
     },
     hubspot: {
       label: "HubSpot",
@@ -170,16 +170,16 @@
       draft: "Prepared OCR + ERP pipeline estimate (99.4% field accuracy, <2s turnaround). Attached deck.",
       score: "96 / 100",
       owner: "Enterprise Desk",
-      sync: "Deal #HS-2190 updated",
+      sync: "Ticket #HS-2190 updated",
       stage: "Proposal Ready",
     },
     email: {
       label: "Email",
-      from: "ops@northstar.io · Follow-up",
-      msg: '"Following up on pricing for outbound voice + CRM hygiene."',
-      draft: "Shared tailored tier breakdown with volume pricing and 2-week rollout timeline.",
+      from: "ops@northstar.io · Support",
+      msg: '"Following up on API onboarding + CRM workspace sync."',
+      draft: "Shared tailored rollout checklist with architecture milestones and 2-week delivery timeline.",
       score: "91 / 100",
-      owner: "Auto-Sequencer",
+      owner: "Support Desk",
       sync: "Thread logged to CRM",
       stage: "Follow-Up Sent",
     },
@@ -215,8 +215,8 @@
       eyebrow: "SOLUTION 02 · VOICE AI TELEPHONY",
       topBrand: "CYPHER VOICE STUDIO",
       topMeta: "<580MS LATENCY · 30+ LANGS",
-      title: "Sub-second voice agents that book & qualify.",
-      desc: "Handle inbound support and outbound follow-ups in natural human cadence with instant CRM logging.",
+      title: "Sub-second voice agents that answer & book.",
+      desc: "Handle inbound support and appointment scheduling in natural human cadence with instant CRM logging.",
       cornerTitle: "AI Calling Agents",
       cornerSub: "Deploy voice pipeline",
       href: "/contact/?from=AI%20Calling%20Agents",
@@ -245,13 +245,13 @@
       eyebrow: "SOLUTION 04 · CHAT & CRM SYNC",
       topBrand: "OMNICHANNEL CRM SYNC",
       topMeta: "SLACK · WHATSAPP · HUBSPOT · EMAIL",
-      title: "Fill every pipeline with qualified, synced leads.",
-      desc: "Auto-draft replies, score buyer intent, assign owners, and keep your CRM clean in real time.",
+      title: "Keep every channel synced to your CRM in real time.",
+      desc: "Auto-draft replies, classify support requests, assign owners, and keep your CRM clean in real time.",
       cornerTitle: "Chat & CRM Sync",
       cornerSub: "Read Strida case study",
       href: "/work/strida/",
       ariaSummary:
-        "Chat and CRM Sync: Bi-directional omnichannel inbox routing, lead scoring, and instant reply drafting.",
+        "Chat and CRM Sync: Bi-directional omnichannel inbox routing, priority scoring, and instant reply drafting.",
     },
     {
       id: "tailored",
@@ -275,7 +275,7 @@
      --------------------------------------------------------- */
   function buildCardBodyHtml(card) {
     if (card.id === "workflow") {
-      const sc = WORKFLOW_SCENARIOS.lead;
+      const sc = WORKFLOW_SCENARIOS.invoice;
       return `
         <div class="rlc-copy">
           <span class="rlc-eyebrow">${esc(card.eyebrow)}</span>
@@ -423,7 +423,7 @@
           <div class="rlc-bubble rlc-bubble--user" data-crm-msg>${esc(ch.msg)}</div>
           <div class="rlc-crm-grid">
             <div class="rlc-crm-kv">
-              <div class="rlc-crm-k">Lead Score</div>
+              <div class="rlc-crm-k">Priority Score</div>
               <div class="rlc-crm-v" data-crm-score>${esc(ch.score)}</div>
             </div>
             <div class="rlc-crm-kv">
@@ -513,7 +513,7 @@
     // Card 1: Workflow Automation
     const wfCard = stageEl.querySelector('.rl-deck__card[data-idx="0"]');
     if (wfCard) {
-      let currentKey = "lead";
+      let currentKey = "invoice";
       let runTimer = null;
       const nodesBox = wfCard.querySelector("[data-wf-nodes]");
       const logEl = wfCard.querySelector("[data-wf-log]");

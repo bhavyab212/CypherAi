@@ -4,7 +4,7 @@ const PROJECTS = [
     index: 0,
     uTZAUbA1P: "strida",
     uLRpQRGcH: "Omkara",
-    V48QqcuXU: "Omkara - WhatsApp AI Sales Agent & Lifecycle Lead Automation",
+    V48QqcuXU: "Omkara - WhatsApp AI Concierge & Automated Scheduling",
     rm2tapp6I: "/work/strida/",
     lQBdWmB0N: "WhatsApp AI",
     dnVagKu6Z: "Real Estate",
@@ -12,9 +12,9 @@ const PROJECTS = [
     gFi3QPm5F: "GPT-4o, WhatsApp Cloud API",
     rA8UF9a3f: "2026 / Enterprise Production",
     tS_yc4nrS: {
-      src: "/images/omkara-banner.png",
-      srcSet: "/images/omkara-banner.png 1536w",
-      alt: "Omkara Real Estate AI & WhatsApp Sales Agent"
+      src: "/images/rstate-banner-concierge.png",
+      srcSet: "/images/rstate-banner-concierge.png 1536w",
+      alt: "RState Real Estate AI & WhatsApp Concierge"
     }
   },
   {

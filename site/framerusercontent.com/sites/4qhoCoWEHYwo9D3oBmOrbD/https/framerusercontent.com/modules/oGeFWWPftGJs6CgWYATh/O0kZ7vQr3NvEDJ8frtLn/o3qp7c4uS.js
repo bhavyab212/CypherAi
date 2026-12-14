@@ -393,7 +393,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                                 "/framerusercontent.com/images/Vmzs9BPwBGqwmFLColqweqbohM.jpg?scale-down-to=512&width=1280&height=960 512w,/framerusercontent.com/images/Vmzs9BPwBGqwmFLColqweqbohM.jpg?scale-down-to=1024&width=1280&height=960 1024w,/framerusercontent.com/images/Vmzs9BPwBGqwmFLColqweqbohM.jpg?width=1280&height=960 1280w",
                             },
                             className: "framer-12u2ukd",
-                            "data-framer-name": "Bonus leads",
+                            "data-framer-name": "Bonus resources",
                             layoutDependency: layoutDependency,
                             layoutId: "S8hO_BubR",
                           }),
@@ -649,7 +649,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                                 "/framerusercontent.com/images/NQSLKjXr39G4tlwS5HAKZJSss.jpg?scale-down-to=512&width=1920&height=1440 512w,/framerusercontent.com/images/NQSLKjXr39G4tlwS5HAKZJSss.jpg?scale-down-to=1024&width=1920&height=1440 1024w,/framerusercontent.com/images/NQSLKjXr39G4tlwS5HAKZJSss.jpg?width=1920&height=1440 1920w",
                             },
                             className: "framer-1u1h6ps",
-                            "data-framer-name": "Bonus leads",
+                            "data-framer-name": "Bonus resources",
                             layoutDependency: layoutDependency,
                             layoutId: "ZgiVVpOfI",
                           }),
@@ -904,7 +904,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                                 "/framerusercontent.com/images/wN50LxSkPG6Mc4HMjt3GsRXTkgE.jpg?scale-down-to=512&width=1280&height=960 512w,/framerusercontent.com/images/wN50LxSkPG6Mc4HMjt3GsRXTkgE.jpg?scale-down-to=1024&width=1280&height=960 1024w,/framerusercontent.com/images/wN50LxSkPG6Mc4HMjt3GsRXTkgE.jpg?width=1280&height=960 1280w",
                             },
                             className: "framer-pjzu84",
-                            "data-framer-name": "Bonus leads",
+                            "data-framer-name": "Bonus resources",
                             layoutDependency: layoutDependency,
                             layoutId: "y7qbN8SKd",
                           }),
@@ -986,7 +986,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                                         "var(--extracted-r6o4lv, rgb(5, 5, 5))",
                                     },
                                     children:
-                                      "100 Design Lead Sources Database",
+                                      "100 Design Resources Database",
                                   }),
                                 }),
                                 className: "framer-n956i2",
@@ -1160,7 +1160,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                                 "/framerusercontent.com/images/8vjlbaKci69kAmHzxGcJw8k8.jpg?scale-down-to=512&width=1280&height=960 512w,/framerusercontent.com/images/8vjlbaKci69kAmHzxGcJw8k8.jpg?scale-down-to=1024&width=1280&height=960 1024w,/framerusercontent.com/images/8vjlbaKci69kAmHzxGcJw8k8.jpg?width=1280&height=960 1280w",
                             },
                             className: "framer-zlhela",
-                            "data-framer-name": "Bonus leads",
+                            "data-framer-name": "Bonus resources",
                             layoutDependency: layoutDependency,
                             layoutId: "TxZKUvqdf",
                           }),
@@ -1390,7 +1390,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function (props, ref) {
                           children: [
                             /*#__PURE__*/ _jsx(motion.div, {
                               className: "framer-fjg4t8",
-                              "data-framer-name": "Bonus leads",
+                              "data-framer-name": "Bonus resources",
                               layoutDependency: layoutDependency,
                               layoutId: "rpeOe3VAI",
                               children: /*#__PURE__*/ _jsx(Image, {

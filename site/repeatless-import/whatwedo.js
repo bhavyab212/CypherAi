@@ -1,9 +1,9 @@
 (function () {
   const CARDS = [
-    { icon: "barChart3", title: "Proven Results", body: "Measured gains from practical automation builds", label: "Proven\nResults", detail: "Real impact for real businesses. Clients across the USA, Canada, and India have reduced manual work, accelerated lead response, and cut operational costs with custom automation." },
+    { icon: "barChart3", title: "Proven Results", body: "Measured gains from practical automation builds", label: "Proven\nResults", detail: "Real impact for real businesses. Clients across the USA, Canada, and India have reduced manual work, accelerated customer response times, and cut operational costs with custom automation." },
     { icon: "gitBranch", title: "n8n Automation", body: "Connected workflows that remove repetitive work", label: "n8n\nAutomation", detail: "Custom automation, maximum efficiency. I design powerful workflows from CRMs to SaaS tools, integrating n8n with Sheets, GHL, Slack, WhatsApp, and more." },
     { icon: "bot", title: "Consultant Approach", body: "Founder-led strategy, build, and iteration", label: "Consultant\nApproach", detail: "Unlike agencies, I work as your dedicated automation consultant, hands-on from strategy to deployment, with ongoing support and optimization as your business scales." },
-    { icon: "sparkles", title: "AI Integration", body: "Embedding intelligence directly into your daily operations", label: "AI\nIntegration", detail: "Bringing generative AI directly into your business workflows. From intelligent lead sorting to auto-drafting responses, AI saves countless hours of manual review." },
+    { icon: "sparkles", title: "AI Integration", body: "Embedding intelligence directly into your daily operations", label: "AI\nIntegration", detail: "Bringing generative AI directly into your business workflows. From intelligent ticket routing to auto-drafting responses, AI saves countless hours of manual review." },
     { icon: "zap", title: "Workflow Optimization", body: "Streamlining complex processes for maximum speed", label: "Workflow\nOptimization", detail: "We analyze your bottlenecks and re-architect your data flow. By removing redundant steps, we ensure your team spends time on high-value tasks instead of data entry." },
     { icon: "trendingUp", title: "Continuous Scaling", body: "Adapting automations as your business volume grows", label: "Continuous\nScaling", detail: "Automations that grow with you. Our infrastructure is designed to handle 10x the volume without breaking a sweat, ensuring smooth operations during rapid scaling." },
     { icon: "link2", title: "Seamless APIs", body: "Bridging software silos to unify your tech stack", label: "Seamless\nAPIs", detail: "No more disjointed tools. We build custom API connectors to ensure your CRM, marketing platforms, and internal databases communicate flawlessly in real-time." },
@@ -14,7 +14,7 @@
   const VISUALS = [
     ["/repeatless-import/assets/workflow_automation_diagram.png", "Example of a multi-step automation workflow"],
     ["/repeatless-import/assets/automations/calling_agent.png", "Workflow that connects a calling agent with a calendar"],
-    ["/repeatless-import/assets/automations/sales_agent.png", "Example of an AI-assisted sales workflow"],
+    ["/repeatless-import/assets/automations/coustmer_support_agent.png", "Example of an AI-assisted customer support workflow"],
     ["/repeatless-import/assets/automations/website_audit_agent.png", "Website audit workflow using AI models"],
     ["/repeatless-import/assets/automations/coustmer_follow_up_system.png", "Example of a customer follow-up workflow"],
     ["/repeatless-import/assets/automations/social_media_content_factory_agent.png", "Example of an automated content workflow"],

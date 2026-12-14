@@ -81,7 +81,7 @@
   // ---------- Services ----------
   function renderServicesList() {
     const content = document.getElementById('rl-modal-content');
-    const cards = window.RL_SERVICES.map((s) => (
+    const cards = window.RL_SERVICES.filter((s) => !s.hidden).map((s) => (
       '<button class="rl-cat-card magic-card" data-service="' + s.id + '">' +
         '<div class="rl-cat-card__inner">' +
           '<div class="rl-cat-card__top">' +
@@ -166,8 +166,9 @@
   let automationCategory = 'All';
 
   function filteredAutomations() {
-    if (automationCategory === 'All') return window.RL_AUTOMATIONS;
-    return window.RL_AUTOMATIONS.filter((e) => e.category.includes(automationCategory) || e.tags.includes(automationCategory));
+    const visible = window.RL_AUTOMATIONS.filter((e) => !e.hidden);
+    if (automationCategory === 'All') return visible;
+    return visible.filter((e) => e.category.includes(automationCategory) || e.tags.includes(automationCategory));
   }
 
   function renderAutomationsList(category) {
@@ -218,7 +219,7 @@
     content.innerHTML =
       '<div class="rl-catalog">' +
         '<div class="rl-catalog__eyebrow">AUTOMATION LIBRARY</div>' +
-        '<div class="rl-catalog__title-row"><h1 class="rl-catalog__title">Automations</h1><span class="rl-count-badge">' + window.RL_AUTOMATIONS.length + ' workflow systems</span></div>' +
+        '<div class="rl-catalog__title-row"><h1 class="rl-catalog__title">Automations</h1><span class="rl-count-badge">' + window.RL_AUTOMATIONS.filter((e) => !e.hidden).length + ' workflow systems</span></div>' +
         '<p class="rl-catalog__subtitle">Selected workflow systems designed to remove repetitive work, connect tools, and keep operations moving.</p>' +
         '<div class="rl-pills">' + pills + '</div>' +
         (entries.length ? ('<div class="rl-auto-wrap">' + featured + '<div class="rl-auto-grid">' + grid + '</div></div>') :

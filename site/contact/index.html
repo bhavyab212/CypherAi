@@ -3,6 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- cypher-phone:begin -->
+<link rel="alternate" media="only screen and (max-width: 809px)" href="/m/contact/">
+<script>
+/* Cypher Ai device split — desktop page guard. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search);
+    if (q.get('view') === 'desktop') { try { sessionStorage.setItem('cypher-view', 'desktop'); } catch (e) {} }
+    if (sessionStorage.getItem('cypher-view') === 'desktop') return;
+    var path = location.pathname;
+    if (/^\/m(\/|$)/.test(path)) return;
+    var ua = navigator.userAgent || '';
+    if (/bot|crawl|spider|slurp|mediapartners|baidu|yandex|sogou|exabot|facebot|ia_archiver|ahrefs|semrush|mj12bot|dotbot|petalbot|bytespider|gptbot|claudebot|ccbot|anthropic|openai|perplexity|cohere|diffbot|webdriver|lighthouse|pagespeed|pingdom/i.test(ua)) return;
+    var narrow = window.matchMedia('(max-width: 809.98px)').matches || Math.min(screen.width, screen.height) < 810;
+    if (narrow) {
+      location.replace('/m/contact/' + location.search + location.hash);
+    }
+  } catch (e) { /* never block rendering */ }
+})();
+</SCRIPT>
+<!-- cypher-phone:end -->
 
 <title>Book a Consultation — Cypher Ai</title>
 <meta name="description" content="Book a free consultation with Cypher Ai. Tell us about your workflows and we'll design the AI automation that fits.">
@@ -452,6 +473,7 @@
     font: inherit;
     transition: background .16s ease, box-shadow .16s ease, transform .16s ease, border-color .16s ease;
   }
+  .opt[hidden] { display: none; }
   .opt:hover { background: rgba(255, 255, 255, 0.8); transform: translateX(2px); }
   .opt__logo {
     width: 34px; height: 34px;
@@ -980,7 +1002,7 @@
         <span class="opt__txt"><span class="opt__label">Chatbots &amp; Dialogflow</span><span class="opt__desc">Google Dialogflow intents &amp; flows</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
       </button>
-      <button type="button" class="opt" data-value="Sales AI Agent" data-logo="/contact/logos/salesforce.svg">
+      <button type="button" class="opt" data-value="Sales AI Agent" data-logo="/contact/logos/salesforce.svg" hidden>
         <span class="opt__logo"><img src="/contact/logos/salesforce.svg" alt=""></span>
         <span class="opt__txt"><span class="opt__label">Sales AI Agent</span><span class="opt__desc">Qualify, chase &amp; follow up on autopilot</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
@@ -1014,7 +1036,7 @@
         <span class="opt__txt"><span class="opt__label">AI Automation</span><span class="opt__desc">Flows &amp; bots with AI in the loop</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
       </button>
-      <button type="button" class="opt" data-value="WhatsApp Outreach Automation" data-logo="/contact/logos/whatsapp.svg">
+      <button type="button" class="opt" data-value="WhatsApp Outreach Automation" data-logo="/contact/logos/whatsapp.svg" hidden>
         <span class="opt__logo"><img src="/contact/logos/whatsapp.svg" alt=""></span>
         <span class="opt__txt"><span class="opt__label">WhatsApp Outreach Automation</span><span class="opt__desc">Broadcasts &amp; 1:1 WhatsApp sequences</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
@@ -1026,17 +1048,17 @@
       </button>
       <button type="button" class="opt" data-value="CRM &amp; Tool Integration" data-logo="/contact/logos/hubspot.svg">
         <span class="opt__logo"><img src="/contact/logos/hubspot.svg" alt=""></span>
-        <span class="opt__txt"><span class="opt__label">CRM &amp; Tool Integration</span><span class="opt__desc">Pipe leads into HubSpot, Sheets &amp; more</span></span>
+        <span class="opt__txt"><span class="opt__label">CRM &amp; Tool Integration</span><span class="opt__desc">Sync customer records into HubSpot, Sheets &amp; more</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
       </button>
-      <button type="button" class="opt" data-value="Email &amp; Marketing Automation" data-logo="/contact/logos/mailchimp.svg">
+      <button type="button" class="opt" data-value="Email &amp; Marketing Automation" data-logo="/contact/logos/mailchimp.svg" hidden>
         <span class="opt__logo"><img src="/contact/logos/mailchimp.svg" alt=""></span>
         <span class="opt__txt"><span class="opt__label">Email &amp; Marketing Automation</span><span class="opt__desc">Drips, newsletters &amp; nurture flows</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
       </button>
 
       <div class="opt-group">Growth &amp; Data</div>
-      <button type="button" class="opt" data-value="Leads Scraper &amp; Qualification" data-logo="/contact/logos/magnet.svg">
+      <button type="button" class="opt" data-value="Leads Scraper &amp; Qualification" data-logo="/contact/logos/magnet.svg" hidden>
         <span class="opt__logo"><img src="/contact/logos/magnet.svg" alt=""></span>
         <span class="opt__txt"><span class="opt__label">Leads Scraper &amp; Qualification</span><span class="opt__desc">Scrape, enrich &amp; score lead lists</span></span>
         <span class="opt__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
@@ -1672,6 +1694,7 @@
     if (!want) return;
     for (var i = 0; i < svcRows.length; i++) {
       var row = svcRows[i];
+      if (row.hidden) continue;
       if (row.getAttribute("data-value").toLowerCase() === want) {
         selectService(
           row.getAttribute("data-value"),

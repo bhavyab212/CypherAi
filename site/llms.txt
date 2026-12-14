@@ -11,7 +11,7 @@
 - [CRM Integrations](https://www.cypherai.in/crm-integrations/): CRM/API integration service.
 - [SEO services](https://www.cypherai.in/seo/): AI SEO and GEO service.
 - [Proof & methodology](https://www.cypherai.in/seo/proof/): claim ledger, changelog, SLAs — nothing presented as measured until it is measured.
-- [RState Automation case study](https://www.cypherai.in/work/rstate-automation/): real estate WhatsApp AI + voice agent build.
+- [RState Automation case study](https://www.cypherai.in/work/rstate-automation/): real estate WhatsApp AI concierge + scheduling pipeline.
 
 ## Entity
 - CypherAi (cypherai.in) is an AI automation agency founded by Priyansh Razz, based in India. Not affiliated with cypherai.ai, cypherbio.ai, or cypherai.asia.

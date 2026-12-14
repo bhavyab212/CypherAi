@@ -297,6 +297,10 @@ async function handle(request, response) {
   const PATCHED_BASENAMES = [
     "ambzybpl4wq6mncuyymodchty-1fy_s3std8sdrhojs.dcndxkii.mjs",
     "wssslb-5mdmtpdf5eghamjf57h2ryfmjpu1rc8po2xc.dqkydi_y.mjs",
+    "2ietfdtrrp-f62qhwjsi3ix3xaagg5kdgmfobkfcaxk.besjusnd.mjs",
+    "eymusuwxe.js",
+    "o3qp7c4us.js",
+    "script_main.dozwlckc.mjs",
     "eikopqdce.js",
     "intro2.css",
     "intro2.js",
