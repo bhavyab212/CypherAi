@@ -1,0 +1,462 @@
+[
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/001-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-5ec4e12474bb.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/002-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/work-bravo/scripts/runtime-e4d04642c9e1.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/003-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/01.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/02.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/03.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/04.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/05.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/06.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/07.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/08.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/004-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/framer-breakpoints-fb23d92883bb.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/005-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/01.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/02.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/03.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/04.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/05.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/06.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/07.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/08.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/09.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/10.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/11.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/12.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/13.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/14.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/15.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/16.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/17.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/18.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/19.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/006-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-1bbdc8997d43.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/007-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-c8612a6e83d3.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/008-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-4fc0392947c2.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/009-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/work-bravo/scripts/runtime-e3b0c44298fc.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/010-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-ea58d776c3a1.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/011-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-6e6fd4a75e67.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/document/012-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/nav/013-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/nav/014-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/nav/015-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-1158a907bb3d.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/nav/016-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/hero/017-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/018-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/019-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/020-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/021-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/recent-work/022-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/023-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/024-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/025-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/026-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/027-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/section/028-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/intro/029-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/intro/030-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/intro/031-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/process/032-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/033-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/034-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/035-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/036-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/037-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/038-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/039-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/040-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/work/041-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/042-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/043-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/founder/044-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/045-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/046-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/faq/047-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/048-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/049-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/h2/050-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/cta/051-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/footer/052-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/footer/053-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/footer/054-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/footer/055-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/footer/056-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/057-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-b76bc843efb4.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/058-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-acb3b83dd1d7.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/059-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-d13309b7f744.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/060-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/data-6bbca9535084.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/061-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/data-28c87ed67e52.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/062-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-f1623dc6ae7e.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/063-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-9b118bbe8cf6.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/064-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/work-bravo/scripts/runtime-e3b0c44298fc.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/065-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/data-22de204c47ea.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/template-overlay/066-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/svg-definitions/067-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/work-bravo/scripts/runtime-e3b0c44298fc.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-bravo/sections/svg-definitions/068-markup.mjs"
+  }
+]

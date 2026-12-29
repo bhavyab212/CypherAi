@@ -1,0 +1,20 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "</SCRIPT>",
+  "\n<!-- cypher-phone:end -->",
+  "\r\n\r\n\r\n<title>",
+  "AI Voice Agents: 24/7 Smart Phone Callers | CypherAi</title>",
+  "\r\n<meta name=\"description\" content=\"CypherAi builds intelligent AI voice agents powered by GPT-4o, ElevenLabs &amp; Twilio. Handle inbound calls and book appointments 24/7. Book a consult.\">",
+  "\r\n<meta name=\"robots\" content=\"index, follow\">",
+  "\r\n<link rel=\"canonical\" href=\"https://www.cypherai.in/voice-agents/\">",
+  "<meta property=\"og:url\" content=\"https://www.cypherai.in/voice-agents/\">",
+  "\r\n<meta property=\"og:type\" content=\"website\">",
+  "\r\n<meta property=\"og:title\" content=\"AI Voice Agents: 24/7 Smart Phone Callers | CypherAi\">",
+  "\r\n<meta property=\"og:description\" content=\"CypherAi builds intelligent AI voice agents powered by GPT-4o, ElevenLabs &amp; Twilio. Handle inbound calls and book appointments 24/7. Book a consult.\">",
+  "\r\n<meta property=\"og:image\" content=\"https://www.cypherai.in/images/og-cover.png\">",
+  "\r\n<meta name=\"twitter:card\" content=\"summary_large_image\">",
+  "\r\n<meta name=\"twitter:title\" content=\"AI Voice Agents: 24/7 Smart Phone Callers | CypherAi\">",
+  "\r\n<meta name=\"twitter:description\" content=\"CypherAi builds intelligent AI voice agents powered by GPT-4o, ElevenLabs &amp; Twilio. Handle inbound calls and book appointments 24/7. Book a consult.\">",
+  "\r\n<link rel=\"icon\" type=\"image/png\" href=\"/images/favicon.png\">",
+  "\r\n\r\n<script type=\"application/ld+json\">",
+].join('');

@@ -1,0 +1,106 @@
+[
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/document/001-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/work-strida/scripts/runtime-d294829f73a7.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/document/002-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/work-strida/scripts/data-d6b46e6b08a7.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/document/003-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-833eee0656d0-part-01.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-833eee0656d0-part-02.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-833eee0656d0-part-03.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/document/004-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/nav/005-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/main/006-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/rst-overview/007-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/h2/008-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/rst-n8n/009-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/h2/010-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/rst-wa/011-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/h2/012-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/rst-blueprint/013-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/h2/014-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/rst-benchmarks/015-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/h2/016-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/rst-roi/017-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/h2/018-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/footer/019-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/runtime-0772f07129ee.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/work-strida/sections/footer/020-markup.mjs"
+  }
+]

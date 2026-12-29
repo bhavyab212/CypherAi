@@ -1,0 +1,62 @@
+[
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/document/001-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/seo-proof/scripts/runtime-8055ff4cb403.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/document/002-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/seo-proof/scripts/data-1f620008be08.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/document/003-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/seo-proof/styles/styles-ffa944b09664.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/document/004-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/header/005-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/nav/006-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/main/007-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/h2/008-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/h2/009-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/h2/010-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/h2/011-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/seo-proof/sections/footer/012-markup.mjs"
+  }
+]

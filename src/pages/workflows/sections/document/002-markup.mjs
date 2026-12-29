@@ -1,0 +1,20 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "</SCRIPT>",
+  "\n<!-- cypher-phone:end -->",
+  "\r\n\r\n\r\n<title>",
+  "AI Workflow Automation: n8n &amp; Make Systems | CypherAi</title>",
+  "\r\n<meta name=\"description\" content=\"CypherAi builds custom n8n and Make automation workflows that eliminate repetitive tasks and scale operations. Deploy in 2-4 weeks. Book a consult.\">",
+  "\r\n<meta name=\"robots\" content=\"index, follow\">",
+  "\r\n<link rel=\"canonical\" href=\"https://www.cypherai.in/workflows/\">",
+  "<meta property=\"og:url\" content=\"https://www.cypherai.in/workflows/\">",
+  "\r\n<meta property=\"og:type\" content=\"website\">",
+  "\r\n<meta property=\"og:title\" content=\"AI Workflow Automation: n8n &amp; Make Systems | CypherAi\">",
+  "\r\n<meta property=\"og:description\" content=\"CypherAi builds custom n8n and Make automation workflows that eliminate repetitive tasks and scale operations. Deploy in 2-4 weeks. Book a consult.\">",
+  "\r\n<meta property=\"og:image\" content=\"https://www.cypherai.in/images/og-cover.png\">",
+  "\r\n<meta name=\"twitter:card\" content=\"summary_large_image\">",
+  "\r\n<meta name=\"twitter:title\" content=\"AI Workflow Automation: n8n &amp; Make Systems | CypherAi\">",
+  "\r\n<meta name=\"twitter:description\" content=\"CypherAi builds custom n8n and Make automation workflows that eliminate repetitive tasks and scale operations. Deploy in 2-4 weeks. Book a consult.\">",
+  "\r\n<link rel=\"icon\" type=\"image/png\" href=\"/images/favicon.png\">",
+  "\r\n\r\n<script type=\"application/ld+json\">",
+].join('');

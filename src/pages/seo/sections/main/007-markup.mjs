@@ -1,0 +1,21 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "<main class=\"wrap\" id=\"main\">",
+  "\r\n  <p class=\"crumbs\">",
+  "<a href=\"/\">",
+  "Home</a>",
+  " / AI SEO Services</p>",
+  "\r\n  <h1>",
+  "AI SEO &amp; Automation Services That Turn Search Into Revenue</h1>",
+  "\r\n  <p class=\"byline\">",
+  "By Priyansh Razz, Founder and AI automation specialist · Published 12 October 2026 · Updated 12 October 2026</p>",
+  "\r\n  <p class=\"lede\">",
+  "CypherAi builds GPT-4o voice agents, n8n workflows, and HubSpot, Salesforce, and GoHighLevel integrations that lift SEO and GEO visibility — then we optimize them so Google ranks you and ChatGPT and Perplexity cite you. One team ships the automation and the search visibility together, so nothing gets lost between an SEO slide deck and production code.</p>",
+  "\r\n  <div class=\"cta-row\">",
+  "\r\n    <a class=\"cta\" href=\"https://wa.me/919582440495\">",
+  "Book a free consultation</a>",
+  "\r\n    <a class=\"cta ghost\" href=\"/contact/\">",
+  "Tell us about your site</a>",
+  "\r\n  </div>",
+  "\r\n\r\n  ",
+].join('');

@@ -1,0 +1,482 @@
+
+.rlc-chip:hover {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.35);
+}
+.rlc-chip:active {
+  transform: translateY(1px);
+}
+.rlc-chip.is-active {
+  background: var(--card-accent, #1f57c3);
+  border-color: var(--card-accent, #1f57c3);
+  color: #ffffff;
+}
+
+.rl-card-canvas[data-theme="obsidian"] .rlc-chip,
+.rl-card-canvas[data-theme="charcoal"] .rlc-chip {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+}
+.rl-card-canvas[data-theme="obsidian"] .rlc-chip:hover,
+.rl-card-canvas[data-theme="charcoal"] .rlc-chip:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+.rl-card-canvas[data-theme="obsidian"] .rlc-chip.is-active,
+.rl-card-canvas[data-theme="charcoal"] .rlc-chip.is-active {
+  background: var(--card-accent, #10b981);
+  border-color: var(--card-accent, #10b981);
+  color: #ffffff;
+}
+
+.rlc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.rlc-btn {
+  appearance: none;
+  border: 0;
+  border-radius: 9999px;
+  padding: 9px 16px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  cursor: pointer;
+  background: var(--card-accent, #1f57c3);
+  color: #ffffff;
+  box-shadow: 0 8px 18px -6px rgba(15, 23, 42, 0.35);
+  transition: transform 140ms ease, filter 160ms ease;
+}
+.rlc-btn:hover {
+  filter: brightness(1.08);
+}
+.rlc-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.rlc-stat-pill {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.78;
+  white-space: nowrap;
+}
+
+/* ---------- Right Interactive App Console Panel ---------- */
+.rlc-panel {
+  position: relative;
+  border-radius: 16px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  box-shadow: 0 20px 44px -22px rgba(15, 23, 42, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+@media (min-width: 640px) {
+  .rlc-panel {
+    padding: 18px;
+    gap: 12px;
+    border-radius: 18px;
+  }
+}
+
+.rl-card-canvas[data-theme="obsidian"] .rlc-panel,
+.rl-card-canvas[data-theme="charcoal"] .rlc-panel {
+  background: rgba(15, 23, 42, 0.72);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 48px -22px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+.rl-card-canvas[data-theme="charcoal"] .rlc-panel {
+  background: rgba(28, 25, 23, 0.86);
+}
+
+.rlc-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.rl-card-canvas[data-theme="obsidian"] .rlc-panel__head,
+.rl-card-canvas[data-theme="charcoal"] .rlc-panel__head {
+  border-bottom-color: rgba(255, 255, 255, 0.09);
+}
+
+.rlc-badge-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: rgba(16, 185, 129, 0.14);
+  color: #047857;
+}
+.rl-card-canvas[data-theme="obsidian"] .rlc-badge-live,
+.rl-card-canvas[data-theme="charcoal"] .rlc-badge-live {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+.rl-card-canvas[data-theme="orange"] .rlc-badge-live {
+  background: rgba(234, 88, 12, 0.14);
+  color: #c2410c;
+}
+
+/* Workflow nodes inside Card 1 */
+.rlc-flow-nodes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.rlc-node {
+  appearance: none;
+  text-align: left;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px 11px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 160ms ease;
+}
+.rlc-node:hover {
+  border-color: #1f57c3;
+}
+.rlc-node.is-running {
+  border-color: #1f57c3;
+  box-shadow: 0 0 0 3px rgba(31, 87, 195, 0.18);
+  transform: translateY(-1px);
+}
+.rlc-node__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.rlc-node__name {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.rlc-node__ms {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #1f57c3;
+  white-space: nowrap;
+}
+.rlc-node__sub {
+  font-size: 11px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Log / transcript / RAG stream rows */
+.rlc-log {
+  border-radius: 10px;
+  padding: 9px 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.45;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 44px;
+}
+.rl-card-canvas[data-theme="obsidian"] .rlc-log {
+  background: rgba(2, 6, 23, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Voice waveform & transcript in Card 2 */
+.rlc-wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 24px;
+}
+.rlc-wave span {
+  display: block;
+  width: 3px;
+  height: 8px;
+  border-radius: 9999px;
+  background: #ea580c;
+  transition: height 180ms ease;
+}
+.rlc-wave.is-playing span {
+  animation: rlcWavePulse 700ms ease-in-out infinite alternate;
+}
+@keyframes rlcWavePulse {
+  0% { height: 5px; opacity: 0.55; }
+  100% { height: 22px; opacity: 1; }
+}
+
+.rlc-transcript {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.rlc-bubble {
+  border-radius: 11px;
+  padding: 8px 11px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.rlc-bubble--ai {
+  background: rgba(234, 88, 12, 0.1);
+  border: 1px solid rgba(234, 88, 12, 0.22);
+  color: #1c1917;
+}
+.rlc-bubble--user {
+  background: #ffffff;
+  border: 1px solid rgba(28, 25, 23, 0.1);
+  color: #44403c;
+}
+.rlc-bubble__role {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+  opacity: 0.72;
+}
+
+/* RAG Citation list in Card 3 */
+.rlc-rag-answer {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #e2e8f0;
+  margin: 0;
+}
+.rlc-citations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.rlc-cite {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 10.5px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+  color: #a7f3d0;
+  white-space: nowrap;
+}
+
+/* CRM Sync rows in Card 4 */
+.rlc-crm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.rlc-crm-kv {
+  background: #f8fafc;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+.rlc-crm-k {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+}
+.rlc-crm-v {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 2px;
+}
+
+/* Tailored Blueprint metrics in Card 5 */
+.rlc-spec-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.rlc-spec-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  font-size: 12px;
+}
+.rlc-spec-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 700;
+  color: #ff9a62;
+  white-space: nowrap;
+}
+
+/* ---------- Reduced Motion Static Stack Fallback ---------- */
+.rl-solutions.rl-deck--reduced .rl-deck__pin {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+  padding: 48px 0 16px;
+}
+.rl-solutions.rl-deck--reduced .rl-deck__stage {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  overflow: visible;
+  perspective: none;
+}
+.rl-solutions.rl-deck--reduced .rl-deck__card {
+  margin-top: 0;
+  transform: none !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+/* Phone / small screen adjustments so everything stays legible above the cutout corner */
+@media (max-width: 759.98px) {
+  .rlc-topbar {
+    height: 34px;
+    padding: 0 14px;
+    font-size: 10px;
+  }
+  .rlc-body {
+    gap: 8px;
+    padding: 12px 14px 72px;
+  }
+  .rlc-copy {
+    gap: 7px;
+  }
+  .rlc-eyebrow {
+    font-size: 9.5px;
+    padding: 3px 8px;
+  }
+  .rlc-title {
+    font-size: 1.2rem;
+    line-height: 1.08;
+  }
+  .rlc-desc {
+    display: none;
+  }
+  .rlc-chip {
+    padding: 4px 9px;
+    font-size: 10.5px;
+  }
+  .rlc-btn {
+    padding: 7px 13px;
+    font-size: 11.5px;
+  }
+  .rlc-panel {
+    padding: 10px 11px;
+    gap: 7px;
+    border-radius: 13px;
+  }
+  .rlc-panel__head {
+    padding-bottom: 5px;
+    font-size: 10px;
+  }
+  .rlc-flow-nodes,
+  .rlc-crm-grid {
+    gap: 6px;
+  }
+  .rlc-node {
+    padding: 6px 8px;
+    gap: 2px;
+    border-radius: 9px;
+  }
+  .rlc-node__name {
+    font-size: 11px;
+  }
+  .rlc-node__ms {
+    font-size: 9.5px;
+  }
+  .rlc-node__sub {
+    display: none;
+  }
+  .rlc-bubble {
+    padding: 6px 9px;
+    font-size: 11px;
+    line-height: 1.32;
+  }
+  .rlc-rag-answer {
+    font-size: 11.5px;
+    line-height: 1.38;
+  }
+  .rlc-cite {
+    padding: 3px 7px;
+    font-size: 9.5px;
+  }
+  .rlc-spec-row {
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+  .rlc-crm-kv {
+    padding: 6px 8px;
+  }
+  .rlc-crm-v {
+    font-size: 11.5px;
+  }
+  .rlc-log {
+    display: none;
+  }
+  .rlc-stat-pill {
+    display: none;
+  }
+  .rl-deck__badge {
+    gap: 10px;
+    padding: 8px 5px 5px 15px;
+  }
+  .rl-deck__badge-title {
+    font-size: 13.5px;
+  }
+  .rl-deck__badge-sub {
+    font-size: 11px;
+  }
+  .rl-deck__badge-btn {
+    width: 34px;
+    height: 34px;
+  }
+  .rl-deck__badge-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* ============================================================
+   Quick Launch cards + Catalog modal
+   Ported from agency-webos (StudioApp.tsx quick-launch cards,
+   SpotlightCard.tsx, ServicesApp.tsx, AutomationsApp.tsx)
+   ============================================================ */
+
+.rl-quicklaunch {
+  background: #fff;
+  padding: 4rem 1.25rem;
+}

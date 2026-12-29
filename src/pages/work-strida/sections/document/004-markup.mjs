@@ -1,0 +1,23 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "</style>",
+  "\n</head>",
+  "\n<body>",
+  "\n<a class=\"skip\" href=\"#main\">",
+  "Skip to main content</a>",
+  "\n\n<!-- Floating Pill Header System (Matches Rest of Website) -->",
+  "\n<div class=\"cypher-floating-header\">",
+  "\n  <div class=\"wrap\">",
+  "\n    <div class=\"cypher-header-row\">",
+  "\n      <div class=\"cypher-pills-left\">",
+  "\n        <a class=\"cypher-pill-btn\" href=\"/work/\">",
+  "← Back</a>",
+  "\n        <a class=\"cypher-pill-btn\" href=\"/\">",
+  "\n          <img src=\"/images/studio-logo.png\" alt=\"Cypher Ai\" class=\"cypher-pill-logo\">",
+  "\n          <span>",
+  "Cypher Ai</span>",
+  "\n        </a>",
+  "\n      </div>",
+  "\n      <div class=\"cypher-pills-right\">",
+  "\n        ",
+].join('');

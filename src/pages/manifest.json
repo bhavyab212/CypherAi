@@ -1,0 +1,62 @@
+[
+  {
+    "output": "site/404/index.html",
+    "manifest": "src/pages/404/manifest.json"
+  },
+  {
+    "output": "site/contact/index.html",
+    "manifest": "src/pages/contact/manifest.json"
+  },
+  {
+    "output": "site/crm-integrations/index.html",
+    "manifest": "src/pages/crm-integrations/manifest.json"
+  },
+  {
+    "output": "site/seo/index.html",
+    "manifest": "src/pages/seo/manifest.json"
+  },
+  {
+    "output": "site/seo/proof/index.html",
+    "manifest": "src/pages/seo-proof/manifest.json"
+  },
+  {
+    "output": "site/voice-agents/index.html",
+    "manifest": "src/pages/voice-agents/manifest.json"
+  },
+  {
+    "output": "site/workflows/index.html",
+    "manifest": "src/pages/workflows/manifest.json"
+  },
+  {
+    "output": "site/work/index.html",
+    "manifest": "src/pages/work/manifest.json"
+  },
+  {
+    "output": "site/work/bravo/index.html",
+    "manifest": "src/pages/work-bravo/manifest.json"
+  },
+  {
+    "output": "site/work/nitro/index.html",
+    "manifest": "src/pages/work-nitro/manifest.json"
+  },
+  {
+    "output": "site/work/project-1/index.html",
+    "manifest": "src/pages/work-project-1/manifest.json"
+  },
+  {
+    "output": "site/work/project-2/index.html",
+    "manifest": "src/pages/work-project-2/manifest.json"
+  },
+  {
+    "output": "site/work/project-3/index.html",
+    "manifest": "src/pages/work-project-3/manifest.json"
+  },
+  {
+    "output": "site/work/rstate-automation/index.html",
+    "manifest": "src/pages/work-rstate-automation/manifest.json"
+  },
+  {
+    "output": "site/work/strida/index.html",
+    "manifest": "src/pages/work-strida/manifest.json"
+  }
+]

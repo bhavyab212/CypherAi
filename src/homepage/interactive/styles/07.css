@@ -1,0 +1,34 @@
+
+.rl-global__next:hover { background:#e9e0d1; transform:translateX(3px); }
+.rl-global__next:focus-visible { outline:2px solid #b8300a; outline-offset:3px; }
+.rl-global--touring .rl-global__city[aria-pressed=true]::after {
+  transform:scaleX(1);
+  animation:rl-global-tour-progress 4.5s linear both;
+}
+@keyframes rl-global-tour-progress {
+  from { transform:scaleX(0); }
+  to { transform:scaleX(1); }
+}
+@media (min-width:810px) and (min-height:600px) {
+  .rl-global__content {
+    min-height:100svh;
+    padding-top:clamp(76px, 10svh, 100px);
+    padding-bottom:clamp(18px, 3svh, 30px);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .rl-global__hero {
+    height:min(650px, calc(100svh - clamp(76px, 10svh, 100px) - 146px));
+    min-height:0;
+    flex:none;
+  }
+  .rl-global__intro h2 { font-size:clamp(50px, min(6.5vw, 10svh), 100px); }
+  .rl-global__eyebrow { margin-bottom:clamp(12px, 2svh, 26px); }
+  .rl-global__description { margin:clamp(12px, 2svh, 26px) 0; }
+  .rl-global__explore { flex:none; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .rl-global__next { transition:none; }
+  .rl-global--touring .rl-global__city[aria-pressed=true]::after { animation:none; }
+}

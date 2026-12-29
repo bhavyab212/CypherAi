@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap');
+
+/* ============================================================
+   CypherAi Workflow Platform Section (replaces legacy intro2)
+   ============================================================ */
+
+/* ---------- Pinned Coast-style Zoom & Blur Portal ---------- */
+.n3-scroll-cinema {
+  position: relative;
+  width: 100%;
+}
+
+.n3-portal-overlay {
+  display: none;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.n3-scroll-cinema.has-portal-motion .n3-portal-overlay {
+  display: block;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100svh;
+  margin-bottom: -100svh;
+  overflow: hidden;
+  will-change: opacity;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgb(0 0 0 / var(--n3-edge-op, 0)) 0%,
+    rgb(0 0 0 / calc(0.42 + 0.58 * var(--n3-edge-op, 0))) 95px,
+    #000 220px
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    rgb(0 0 0 / var(--n3-edge-op, 0)) 0%,
+    rgb(0 0 0 / calc(0.42 + 0.58 * var(--n3-edge-op, 0))) 95px,
+    #000 220px
+  );
+}
+
+@media (min-width: 768px) {
+  .n3-scroll-cinema.has-portal-motion {
+    height: 100dvh;
+    overflow: hidden;
+    background: transparent;
+  }
+
+  .n3-scroll-cinema.has-portal-motion .n3-portal-overlay {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    margin-bottom: 0;
+  }
+
+  .n3-scroll-cinema.has-portal-motion .intro2-section.n3-root {
+    height: 100%;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.n3-scroll-cinema.has-portal-motion .intro2-section.n3-root {
+  will-change: transform, filter;
+  transform-origin: 50% 50%;
+}
+
+.n3-portal-top-fade {
+  display: none;
+}
+
+.n3-portal-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#n3-portal-word {
+  font-family: 'Onest', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  user-select: none;
+}
+
+.n3-portal-scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: 2.25rem;
+  transform: translateX(-50%);
+  z-index: 4;
+  font-family: 'Onest', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: rgb(255 255 255 / 0.72);
+  will-change: opacity, transform;
+}
+
+.intro2-section.n3-root,
+.intro2-section.n3-root *,
+.intro2-section.n3-root *::before,
+.intro2-section.n3-root *::after {
+  box-sizing: border-box;
+}
+
+.intro2-section.n3-root {
+  --color-n3-page: #f8f7f3;
+  --color-n3-ink: #171717;
+  --color-n3-grey: #74716c;
+  --color-n3-line: #d9d6d0;
+  --color-n3-accent: #ff7a2f;
+  --font-n3-sans: 'Onest', 'Inter', 'RL Manrope', ui-sans-serif, system-ui, sans-serif;
+
+  --n3-float: 10;
+  --n3-float-seconds: 6.5s;
+  --n3-gutter: 20px;
+
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+  width: 100%;
+  overflow-x: clip;
+  overflow-y: visible;
+  font-family: var(--font-n3-sans);
+  color: var(--color-n3-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 0;
+}
+
+@media (min-width: 640px) {
+  .intro2-section.n3-root {
+    --n3-gutter: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .intro2-section.n3-root {
+    --n3-gutter: 56px;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.intro2-section .n3-frame {
+  padding-left: var(--n3-gutter);
+  padding-right: var(--n3-gutter);
+}
+
+/* ---------- Background: warm paper, one soft light behind the visual ---------- */
+.intro2-section.n3-bg {
+  background:
+    radial-gradient(ellipse 60% 70% at 74% 52%, rgb(255 255 255 / 0.95) 0%, rgb(255 255 255 / 0) 70%),
+    radial-gradient(ellipse 40% 45% at 78% 58%, rgb(255 122 47 / 0.07) 0%, rgb(255 122 47 / 0) 70%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, rgb(233 230 223 / 0.7) 0%, rgb(233 230 223 / 0) 70%),
+    var(--color-n3-page);
+}
+
+/* Seamless atmospheric bridge when following the Framer hero (non-portal fallback) */
+.intro2-section.has-hero-above:not(.in-portal).n3-bg {
+  background: transparent;
+}
+
+.intro2-section.has-hero-above:not(.in-portal).n3-bg::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  top: -136px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: -20;
+  background:
+    radial-gradient(ellipse 60% 62% at 74% 54%, rgb(255 255 255 / 0.95) 0%, rgb(255 255 255 / 0) 70%),
+    radial-gradient(ellipse 40% 42% at 78% 60%, rgb(255 122 47 / 0.07) 0%, rgb(255 122 47 / 0) 70%),
+    radial-gradient(ellipse 50% 36% at 100% 12%, rgb(233 230 223 / 0.7) 0%, rgb(233 230 223 / 0) 70%),
+    var(--color-n3-page);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgb(0 0 0 / 0.35) 95px, rgb(0 0 0 / 0.85) 185px, #000 280px);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgb(0 0 0 / 0.35) 95px, rgb(0 0 0 / 0.85) 185px, #000 280px);
+}
+
+/* Seamless atmospheric bridge into the dark Globe section below */
+.intro2-section.has-globe-below::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 108px;
+  z-index: 1;
+  opacity: var(--n3-exit-fade, 1);
+  background: linear-gradient(
+    to bottom,
+    rgb(248 247 243 / 0) 0%,
+    rgb(248 247 243 / 0) 34%,
+    rgb(28 27 28 / 0.36) 72%,
+    #050608 100%
+  );
+  background: linear-gradient(
+    to bottom in oklab,
+    rgb(248 247 243 / 0) 0%,
+    rgb(248 247 243 / 0) 34%,
+    rgb(5 6 8 / 0.48) 74%,
+    #050608 100%
+  );
+}
+
+.intro2-section.has-globe-below .n3-hero-grid {
+  padding-bottom: 5.5rem;
+}
+
+@media (min-width: 1024px) {
+  .intro2-section.has-globe-below .n3-hero-grid {
+    padding-top: 2.75rem;
+    padding-bottom: 6rem;
+  }
+}
+
+.intro2-section .n3-halo {
+  pointer-events: none;
+  position: absolute;
+  inset: 6%;
+  border-radius: 9999px;
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.9), rgb(255 255 255 / 0));
+}
+
+/* ---------- Floor Grid + Cursor Spotlight ---------- */
+.intro2-section .n3-floor-wrap {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 84%, transparent 100%);
+}
+
+.intro2-section .n3-floor,
+.intro2-section .n3-floor-lit {
+  --n3-floor-area: radial-gradient(ellipse 75% 80% at 72% 70%, #000 20%, transparent 100%);
+  --n3-floor-edges:
+    linear-gradient(to left, transparent 0%, #000 22%), linear-gradient(to top, transparent 0%, #000 28%);
+  -webkit-mask-image: var(--n3-floor-area), var(--n3-floor-edges);
+  mask-image: var(--n3-floor-area), var(--n3-floor-edges);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+.intro2-section .n3-floor {
+  position: absolute;
+  inset: 0;
+  opacity: 0.35;
+}
+
+.intro2-section .n3-floor-spot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 340px;
+  height: 340px;
+  opacity: 0;
+  transition: opacity 400ms ease;
+  will-change: transform, opacity;
+  -webkit-mask-image: radial-gradient(closest-side, #000 0%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 0%, transparent 100%);
+}
+
+.intro2-section .n3-floor-lit {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
+
+.intro2-section .n3-floor-lit-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.intro2-section [data-spot='on'] > .n3-floor-spot {
+  opacity: 0.7;
+}
+
+@media (max-width: 1023px) {
+  .intro2-section .n3-floor,
+  .intro2-section .n3-floor-lit {
+    --n3-floor-area: radial-gradient(ellipse 90% 60% at 50% 75%, #000 20%, transparent 100%);
+  }
+}
+
+.intro2-section .n3-fade-edge {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 14%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 14%);
+}
+
+@media (max-width: 1023px) {
+  .intro2-section .n3-fade-edge {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* ---------- Main Grid ---------- */
+.intro2-section .n3-hero-grid {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 2.25rem;
+  padding-bottom: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .intro2-section .n3-hero-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 3rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .intro2-section .n3-hero-grid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 5rem;
+  }
+}
+
+/* ---------- Left Copy Column ---------- */
+.intro2-section .n3-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.intro2-section .n3-eyebrow {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-n3-grey);
+}
+
+.intro2-section .n3-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background-color: var(--color-n3-accent);
+  box-shadow: 0 0 0 4px rgb(255 122 47 / 0.14);
+}
+
+.intro2-section .n3-h1 {
+  margin: 1.75rem 0 0;
+  font-family: var(--font-n3-sans);
+  font-size: clamp(2.25rem, 1rem + 3.35vw, 4.35rem);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  color: var(--color-n3-ink);
+}
+
+.intro2-section .n3-h1-line {
+  display: block;
+}
+
+.intro2-section .n3-accent {
+  color: var(--color-n3-accent);
+}
+
+.intro2-section .n3-body {
+  margin: 1.75rem 0 0;
+  max-width: 30rem;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--color-n3-grey);
+}
+
+@media (min-width: 1024px) {
+  .intro2-section .n3-body {
+    font-size: 19px;
+  }
+}
+
+.intro2-section .n3-ctas {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* ---------- Buttons + 3D Cube Label Flip ---------- */
+.intro2-section .n3-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3.25rem;
+  border-radius: 9999px;
+  font-size: 16px;
+  text-decoration: none;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .intro2-section .n3-btn {
+    height: 3.5rem;
+  }
+}
+
+.intro2-section .n3-btn-primary {
+  background-color: var(--color-n3-accent);
+  color: #ffffff;
+  font-weight: 500;
+  padding: 0 1.75rem;
+}
+
+.intro2-section .n3-btn-primary:focus-visible {
+  outline: 2px solid var(--color-n3-ink);
+  outline-offset: 2px;
+}
+
+.intro2-section .n3-btn-secondary {
+  background-color: rgb(255 255 255 / 0.5);
+  border: 1px solid var(--color-n3-line);
+  color: var(--color-n3-ink);
+  font-weight: 400;
+  padding: 0 1.5rem;
+}

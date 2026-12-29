@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://www.cypherai.in"><img src="https://img.shields.io/badge/Production_URL-www.cypherai.in-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Production Domain" /></a>
   <img src="https://img.shields.io/badge/SEO_Health-95%2F100-15803D?style=for-the-badge&logo=google&logoColor=white" alt="SEO Health 95/100" />
-  <img src="https://img.shields.io/badge/Mobile_Parity-15%2F15_PASS-0284C7?style=for-the-badge&logo=apple&logoColor=white" alt="Mobile Parity 15/15" />
+  <img src="https://img.shields.io/badge/Mobile_Parity-16%2F16_PASS-0284C7?style=for-the-badge&logo=apple&logoColor=white" alt="Mobile Parity 16/16" />
   <img src="https://img.shields.io/badge/Automated_Gates-45%2B_PASS-FF3700?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automated Gates" />
   <img src="https://img.shields.io/badge/Node.js-v20%2B-22C55E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node Engine" />
 </p>
@@ -33,7 +33,7 @@ This repository hosts the **high-performance static web application, service inf
 ### Key Technical Achievements
 - **Eradicated Staging Canonical Leaks:** Eliminated 35 hardcoded Framer staging domain links (`kind-fruit-367546.framer.app`), executing a clean cutover to `https://www.cypherai.in/`.
 - **4 Comprehensive Service Hubs:** Built over 8,200 words of high-density, authoritative content across Voice Agents, Workflows, CRM Integrations, and AI SEO.
-- **15/15 Mobile Mirror Parity:** Automated phone mirror generator (`site/m/`) with zero byte drift outside marker blocks and automatic desktop crawler bypass.
+- **16/16 Mobile Mirror Parity:** Automated phone mirror generator (`site/m/`) with normalized content parity outside marker blocks and automatic desktop crawler bypass.
 - **45+ Automated SEO & Schema Gates:** Zero-dependency automated test suite (`scripts/check-seo.mjs`) ensuring 100% compliance with title/meta lengths, sitemap coverage, and Schema.org rules.
 - **Generative Engine Optimization (GEO):** Optimized for citation across **ChatGPT Search**, **Perplexity AI**, and **Google AI Overviews** with machine-readable `llms.txt`, verified JSON-LD graphs, and a GS1-style Claim Provenance Ledger.
 
@@ -104,6 +104,33 @@ CypherAi delivers enterprise-grade automations in focused **2 to 4-week deployme
 
 ---
 
+## Editing the site
+
+The homepage source is organized under `src/homepage/`, and the other 15 desktop pages under `src/pages/`. The corresponding `site/**/index.html` files are generated outputs; edit the sources instead of the generated pages. `src/pages/manifest.json` maps each route to its page manifest. Each page manifest lists markup modules and raw CSS, JavaScript, or JSON blocks in their original order. Shared legacy Framer blocks live in `src/shared/legacy/`; the large shared font and layout sheets are split at top-level rule boundaries under `src/shared/framer/`. Shared blocks are used by multiple pages, so edits affect every page that references them.
+
+- `sections/` contains ordered markup modules grouped by the original page's hero, process, work, founder, FAQ, and other regions. Each module exports markup as a string so the original Framer DOM and hydration boundaries remain unchanged.
+- `styles/` contains the original inline style blocks. `scripts/` contains the original inline JavaScript and data blocks. Markup modules for the four dynamically inserted interactive sections live under `sections/`. Site-owned interactive CSS and JavaScript are maintained in `src/homepage/interactive/` and are assembled into `site/repeatless-import/` during the build. JavaScript parts are sequential slices of the original scripts: edit them as parts of the same script, and do not load them separately.
+- `manifest.json` defines the exact assembly order. Some fragment boundaries occur within a surrounding DOM container; preserve their order and the surrounding tags when editing.
+
+After making changes, run:
+
+```bash
+npm run list:sections -- seo # Locate section files by heading (use home or another route)
+npm run build:site          # Assemble desktop pages and regenerate phone mirrors
+npm run check:site          # Verify page assembly, SEO and mobile parity
+npm run test:site           # Compare assembled pages and saved baseline hashes
+npm run build:home          # Assemble only the homepage and injected sections
+npm run build:pages         # Assemble only the 15 other desktop pages
+npm run check:home          # Check the homepage and injected sections
+npm run check:pages         # Check the 15 other desktop pages
+```
+
+This is a lossless modularization of the existing Framer export, not a React rewrite. Framer owns and hydrates parts of the DOM; a content or structural change can also require updates to its bundled runtime. Check both desktop and phone behavior when making changes. Generated HTML remains large because it still includes the existing server-rendered markup and Framer styles required by that runtime. The source files are divided for maintenance; the generated output is retained so static hosts and crawlers receive the same document as before.
+
+To see which page manifests reference a shared block, search for its full `src/shared/...` path in `src/pages/**/manifest.json` and `src/homepage/manifest.json`. After an intentional site change, review the generated differences and update `tests/fixtures/restored-site-sha256.json` for the changed outputs; `npm run test:site` otherwise reports changes against the restored reference. The SHA-256 fixture is a visual-preservation guard for generated bytes, not a substitute for browser interaction testing.
+
+---
+
 ## 📂 Project Architecture
 
 ```
@@ -115,7 +142,7 @@ CypherAi-main/
 ├── .gitignore                         # Strict repository exclusions
 │
 ├── scripts/
-│   ├── build-mobile.mjs               # Phone mirror generator with git HEAD parity validation
+│   ├── build-mobile.mjs               # Phone mirror generator with working-tree parity validation
 │   ├── check-seo.mjs                  # Automated 45+ rule SEO gate checker
 │   └── generate-pdf.py                # Standalone script for building the 5-page PDF report
 │
@@ -145,7 +172,7 @@ CypherAi-main/
     ├── voice-agents/                  # AI Voice Agents service hub
     ├── workflows/                     # AI Workflow Automation service hub
     ├── crm-integrations/              # CRM Integrations service hub
-    ├── m/                             # 15 phone mirrors generated by build-mobile.mjs
+    ├── m/                             # 16 phone mirrors generated by build-mobile.mjs
     ├── overlay/                       # Hide-edit affordance scripts
     └── images/                        # Logos, OG cover cards, process illustrations
 ```
@@ -167,11 +194,11 @@ npm run check:seo
 - Ensures zero deprecated `HowTo` or restricted `FAQPage` schemas exist.
 - Asserts exact 14/14 route sitemap coverage.
 
-### 2. Verify Mobile Mirror Parity (15/15 PASS)
+### 2. Verify Mobile Mirror Parity (16/16 PASS)
 ```bash
 npm run build:mobile -- --check
 ```
-- Validates that every mirror file in `site/m/` is byte-identical to its desktop counterpart outside the marker block `<!-- cypher-phone:begin -->` ... `<!-- cypher-phone:end -->`.
+- Validates that every mirror file in `site/m/` is equivalent to its desktop counterpart after stripping marker blocks and normalizing relative asset paths `<!-- cypher-phone:begin -->` ... `<!-- cypher-phone:end -->`.
 - Guarantees search engine crawlers always get the clean desktop HTML, while mobile users receive the touch-optimized viewport.
 
 ---

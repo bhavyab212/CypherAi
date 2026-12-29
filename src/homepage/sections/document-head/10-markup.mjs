@@ -1,0 +1,22 @@
+// Original markup fragment; output order is defined in ../../manifest.json.
+export default [
+  "</style>",
+  "\r\n\r\n\t<link rel=\"stylesheet\" href=\"/boot-loader.css\">",
+  "<link rel=\"stylesheet\" href=\"/liquid-nav.css?v=4\"><script defer src=\"/liquid-nav.js?v=4\"></script>",
+  "\r\n</head>",
+  "\r\n<body>",
+  "\r\n\t<div id=\"phantom-boot-loader\">",
+  "\r\n  <div class=\"pbl-content\">",
+  "\r\n    <div class=\"pbl-logo-wrap\">",
+  "\r\n      <img src=\"/images/boot-logo.png\" alt=\"Cypher Ai\" class=\"pbl-logo\" />",
+  "\r\n    </div>",
+  "\r\n    <div class=\"pbl-progress-container\">",
+  "\r\n      <div class=\"pbl-progress-bar\" id=\"pbl-progress-bar\">",
+  "</div>",
+  "\r\n    </div>",
+  "\r\n    <div class=\"pbl-percentage\" id=\"pbl-percentage\">",
+  "0%</div>",
+  "\r\n  </div>",
+  "\r\n</div>",
+  "\r\n<script src=\"/boot-loader.js\">",
+].join('');

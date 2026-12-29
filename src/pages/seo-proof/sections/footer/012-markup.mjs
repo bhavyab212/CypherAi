@@ -1,0 +1,22 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "<footer>",
+  "\r\n  <div class=\"wrap\">",
+  "\r\n    <p>",
+  "&copy; CypherAi, 2026 · <a href=\"/\">",
+  "Home</a>",
+  " · <a href=\"/work/\">",
+  "Work</a>",
+  " · <a href=\"/contact/\">",
+  "Contact</a>",
+  " · <a href=\"/seo/\">",
+  "AI SEO Services</a>",
+  "</p>",
+  "\r\n    <p>",
+  "CypherAi (cypherai.in) is an AI automation agency. Not affiliated with cypherai.ai, cypherbio.ai, or cypherai.asia.</p>",
+  "\r\n  </div>",
+  "\r\n</footer>",
+  "\r\n</body>",
+  "\r\n</html>",
+  "\r\n",
+].join('');

@@ -1,0 +1,21 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "<main class=\"wrap\" id=\"main\">",
+  "\r\n  <p class=\"crumbs\">",
+  "<a href=\"/\">",
+  "Home</a>",
+  " / AI Voice Agents</p>",
+  "\r\n  <h1>",
+  "Intelligent AI Voice Agents That Answer Every Customer Call</h1>",
+  "\r\n  <p class=\"byline\">",
+  "By Priyansh Razz, Founder and AI automation specialist · Published 12 October 2026</p>",
+  "\r\n  <p class=\"lede\">",
+  "CypherAi designs, builds, and deploys production-grade AI voice agents engineered for 24/7 inbound customer support, inquiry routing, and appointment scheduling over live phone lines. Powered by low-latency GPT-4o orchestration, hyper-realistic ElevenLabs neural voice synthesis, and enterprise Twilio telephony, our voice systems eliminate customer hold times, handle dynamic multi-turn conversations, schedule meetings directly on your calendar, and write structured call summaries into your CRM in real time. We replace rigid numeric IVR trees and expensive human call center overhead with natural, conversational voice automation that never misses an incoming call.</p>",
+  "\r\n  <div class=\"cta-row\">",
+  "\r\n    <a class=\"cta\" href=\"https://wa.me/919582440495\">",
+  "Book a free consultation</a>",
+  "\r\n    <a class=\"cta ghost\" href=\"/contact/\">",
+  "Test an agent live</a>",
+  "\r\n  </div>",
+  "\r\n\r\n  ",
+].join('');

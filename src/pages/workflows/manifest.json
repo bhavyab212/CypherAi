@@ -1,0 +1,70 @@
+[
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/document/001-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/workflows/scripts/runtime-2c513e6cefd7.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/document/002-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/workflows/scripts/data-9df8327a319b.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/document/003-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-f09f15aa7d2e.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/document/004-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/header/005-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/nav/006-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/main/007-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/h2/008-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/h2/009-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/h2/010-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/h2/011-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/h2/012-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/h2/013-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/workflows/sections/footer/014-markup.mjs"
+  }
+]

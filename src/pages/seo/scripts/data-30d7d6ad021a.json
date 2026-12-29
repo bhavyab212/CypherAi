@@ -1,0 +1,39 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.cypherai.in/#org",
+      "name": "CypherAi",
+      "alternateName": ["Cypher Ai", "CypherAI"],
+      "url": "https://www.cypherai.in/",
+      "logo": "https://www.cypherai.in/images/favicon.png",
+      "description": "CypherAi (cypherai.in) is an AI automation agency building voice agents, workflows, and CRM integrations.",
+      "founder": { "@type": "Person", "name": "Priyansh Razz", "jobTitle": "Founder, AI automation specialist" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cypherai.in/seo/#page",
+      "url": "https://www.cypherai.in/seo/",
+      "name": "AI SEO Services: Voice, CRM & Workflow Automation | CypherAi",
+      "description": "CypherAi builds GPT-4o voice agents, n8n workflows and HubSpot/Salesforce/GoHighLevel integrations that lift SEO and GEO visibility.",
+      "isPartOf": { "@id": "https://www.cypherai.in/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "AI SEO Services",
+      "url": "https://www.cypherai.in/seo/",
+      "provider": { "@id": "https://www.cypherai.in/#org" },
+      "description": "Technical SEO audits, GEO, voice agents, workflow automation, and CRM integrations that turn search into revenue.",
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.cypherai.in/" },
+        { "@type": "ListItem", "position": 2, "name": "AI SEO Services", "item": "https://www.cypherai.in/seo/" }
+      ]
+    }
+  ]
+}

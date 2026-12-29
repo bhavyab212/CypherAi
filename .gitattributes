@@ -1,0 +1,7 @@
+# Framer exports and their source fragments contain deliberate mixed line endings.
+# Preserve their bytes across checkouts so lossless page assembly is reproducible.
+/src/** -text
+/site/*.html -text
+/site/**/*.html -text
+/site/repeatless-import/*.css -text
+/site/repeatless-import/*.js -text

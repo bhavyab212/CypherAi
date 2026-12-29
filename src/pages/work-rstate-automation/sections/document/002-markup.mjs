@@ -1,0 +1,21 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "</SCRIPT>",
+  "\n<!-- cypher-phone:end -->",
+  "\n\n<title>",
+  "RState Automation: Real Estate AI &amp; n8n Pipeline | CypherAi</title>",
+  "\n<meta name=\"description\" content=\"CypherAi engineered RState Automation, an autonomous WhatsApp AI property concierge and n8n pipeline with 30-day client follow-up and scheduling.\">",
+  "\n<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">",
+  "\n<link rel=\"canonical\" href=\"https://www.cypherai.in/work/rstate-automation/\">",
+  "<meta property=\"og:url\" content=\"https://www.cypherai.in/work/rstate-automation/\">",
+  "\n<meta property=\"og:type\" content=\"article\">",
+  "\n<meta property=\"og:title\" content=\"RState Automation: Real Estate AI &amp; n8n Pipeline | CypherAi\">",
+  "\n<meta property=\"og:description\" content=\"CypherAi engineered RState Automation, an autonomous WhatsApp AI property concierge and n8n pipeline with 30-day client follow-up and scheduling.\">",
+  "\n<meta property=\"og:image\" content=\"https://www.cypherai.in/images/rstate-banner-concierge.png\">",
+  "\n<meta name=\"twitter:card\" content=\"summary_large_image\">",
+  "\n<meta name=\"twitter:title\" content=\"RState Automation: Real Estate AI &amp; n8n Pipeline | CypherAi\">",
+  "\n<meta name=\"twitter:description\" content=\"CypherAi engineered RState Automation, an autonomous WhatsApp AI property concierge and n8n pipeline with 30-day client follow-up and scheduling.\">",
+  "\n<meta name=\"twitter:image\" content=\"https://www.cypherai.in/images/rstate-banner-concierge.png\">",
+  "\n<link rel=\"icon\" type=\"image/png\" href=\"/images/favicon.png\">",
+  "\n\n<script type=\"application/ld+json\">",
+].join('');

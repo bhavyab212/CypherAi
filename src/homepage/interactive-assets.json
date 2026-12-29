@@ -1,0 +1,110 @@
+[
+  {
+    "output": "site/repeatless-import/antimetal.css",
+    "sources": [
+      "src/homepage/interactive/antimetal/01.css"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/antimetal.js",
+    "sources": [
+      "src/homepage/interactive/antimetal/01.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/catalog-data.js",
+    "sources": [
+      "src/homepage/interactive/catalog-data/01.js",
+      "src/homepage/interactive/catalog-data/02.js",
+      "src/homepage/interactive/catalog-data/03.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/catalog-icons.js",
+    "sources": [
+      "src/homepage/interactive/catalog-icons/01.js",
+      "src/homepage/interactive/catalog-icons/02.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/catalog.js",
+    "sources": [
+      "src/homepage/interactive/catalog/01.js",
+      "src/homepage/interactive/catalog/02.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/contact-cta.js",
+    "sources": [
+      "src/homepage/interactive/contact-cta/01.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/globe.js",
+    "sources": [
+      "src/homepage/interactive/globe/01.js",
+      "src/homepage/interactive/globe/02.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/inject.js",
+    "sources": [
+      "src/homepage/interactive/inject/01.js",
+      "src/homepage/interactive/inject/02.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/intro2.css",
+    "sources": [
+      "src/homepage/interactive/intro2/01.css",
+      "src/homepage/interactive/intro2/02.css"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/intro2.js",
+    "sources": [
+      "src/homepage/interactive/intro2/01.js",
+      "src/homepage/interactive/intro2/02.js",
+      "src/homepage/interactive/intro2/03.js",
+      "src/homepage/interactive/intro2/04.js",
+      "src/homepage/interactive/intro2/05.js",
+      "src/homepage/interactive/intro2/06.js",
+      "src/homepage/interactive/intro2/07.js",
+      "src/homepage/interactive/intro2/08.js",
+      "src/homepage/interactive/intro2/09.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/solutions.js",
+    "sources": [
+      "src/homepage/interactive/solutions/01.js",
+      "src/homepage/interactive/solutions/02.js",
+      "src/homepage/interactive/solutions/03.js",
+      "src/homepage/interactive/solutions/04.js"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/styles.css",
+    "sources": [
+      "src/homepage/interactive/styles/01.css",
+      "src/homepage/interactive/styles/02.css",
+      "src/homepage/interactive/styles/03.css",
+      "src/homepage/interactive/styles/04.css",
+      "src/homepage/interactive/styles/05.css",
+      "src/homepage/interactive/styles/06.css",
+      "src/homepage/interactive/styles/07.css"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/whatwedo.css",
+    "sources": [
+      "src/homepage/interactive/whatwedo/dimensional.css"
+    ]
+  },
+  {
+    "output": "site/repeatless-import/whatwedo.js",
+    "sources": [
+      "src/homepage/interactive/whatwedo/dimensional.js"
+    ]
+  }
+]

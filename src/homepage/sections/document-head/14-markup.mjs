@@ -1,0 +1,21 @@
+// Original markup fragment; output order is defined in ../../manifest.json.
+export default [
+  "</style>",
+  "<div data-framer-root class=\"framer-uf72o framer-T7IxC framer-f1AEy framer-ww2Iu framer-e9Yxo framer-9ipBR framer-zEDFh framer-LD8Sc framer-4kFkF framer-1qit58p\" data-selection=\"true\" style=\"min-height:100vh;width:auto;display:contents\">",
+  "<div class=\"framer-akwmn1\" data-framer-name=\"noise\">",
+  "<div data-framer-background-image-wrapper=\"true\" style=\"position:absolute;border-radius:inherit;corner-shape:inherit;top:0;right:0;bottom:0;left:0;background-image:url(/framerusercontent.com/images/6mcf62RlDfRfU61Yg5vb2pefpi4.png?width=256&amp;height=256);background-repeat:repeat;background-position:left top;border:0;background-size:150px auto\">",
+  "</div>",
+  "</div>",
+  "<div class=\"framer-19638bs\" data-framer-name=\"bg\">",
+  "<div class=\"framer-1q5tj4x\" style=\"transform:skewX(45deg)\">",
+  "</div>",
+  "<div class=\"framer-113bvzp\" style=\"transform:skewX(45deg)\">",
+  "</div>",
+  "<div class=\"framer-1h392ap\" style=\"transform:skewX(45deg)\">",
+  "</div>",
+  "<div class=\"framer-51qstn\" style=\"transform:skewX(45deg)\">",
+  "</div>",
+  "<div class=\"framer-1lq1g3k\" style=\"transform:skewX(45deg)\">",
+  "</div>",
+  "</div>",
+].join('');

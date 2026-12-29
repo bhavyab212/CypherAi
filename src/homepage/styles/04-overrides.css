@@ -1,0 +1,18 @@
+
+#__framer-badge-container,
+.framer-81qb5z-container,
+[data-framer-name="Framer CTA"],
+[data-framer-name="Remix for free"],
+[data-framer-name="pricing"],
+[data-framer-name="Pricing"],
+#pricing {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}

@@ -1,0 +1,48 @@
+
+.rl-import .wwd-controls button:active:not(:disabled) { box-shadow:inset 2px 2px 5px #c9c1b5; }
+.wwd-display { background:#eeeae2; }
+.wwd-display__top { min-height:38px; }
+.wwd-visual { margin:0 10px; border:1px solid #211f1e; border-radius:8px; overflow:hidden; }
+.rl-import .wwd-visual__frame { height:clamp(300px,43vh,540px); }
+.wwd-visual img { object-fit:cover; }
+.wwd-visual__frame:hover img { filter:brightness(1.08); }
+.wwd-visual figcaption { padding:8px 12px; }
+.wwd-copy { padding:15px 20px 18px; border-top:0; }
+.wwd-copy__title { font-size:clamp(26px,2.6vw,39px); }
+.wwd-copy__detail { line-height:1.5; }
+@media (min-width:810px) and (max-height:760px) {
+ .wwd-shell { padding-top:82px; padding-bottom:20px; }
+ .wwd-head { padding-bottom:10px; }
+ .wwd-head h2 { font-size:clamp(40px,4.3vw,55px); }
+ .wwd-label { margin-bottom:5px; }
+ .wwd-journey { padding-top:10px; }
+ .wwd-stage { padding-top:10px; }
+ .wwd-rail__top { padding:9px 14px; }
+ .rl-import .wwd-tab { min-height:34px; padding-block:7px; }
+ .wwd-tab__number { top:9px; }
+ .wwd-tab[aria-selected=true] .wwd-tab__summary { margin-top:4px; }
+ .wwd-controls { padding:8px; }
+ .rl-import .wwd-controls button { min-width:38px; height:38px; }
+ .wwd-display__top { min-height:32px; }
+ .rl-import .wwd-visual__frame { height:clamp(235px,37vh,310px); }
+ .wwd-copy { padding:10px 16px 12px; }
+ .wwd-copy__title { font-size:27px; }
+ .wwd-copy__body { margin-top:4px; }
+ .wwd-copy__detail { font-size:12px; }
+}
+@media (max-width:809px) {
+ .wwd-shell { padding:100px 20px 80px; }
+ .wwd-head h2 { font-size:clamp(44px,10vw,64px); }
+ .wwd-journey { padding-top:14px; font-size:9px; gap:8px; }
+ .wwd-stage { padding-top:14px; gap:18px; }
+ .wwd-rail,.wwd-display { box-shadow:7px 7px 15px #c4bdb1,-5px -5px 12px #fffdf7; }
+ .wwd-controls { padding:8px; }
+ .rl-import .wwd-controls button { min-width:44px; height:44px; }
+ .wwd-visual { margin:0 7px; }
+ .rl-import .wwd-visual__frame { height:clamp(210px,62vw,360px); }
+ .wwd-copy { padding:16px; }
+}
+@media (prefers-reduced-motion:reduce) { .wwd-journey { display:none; } }
+
+.wwd-journey { display:none; }
+.wwd-has-story .wwd-journey { display:flex; }
