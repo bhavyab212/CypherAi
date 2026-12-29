@@ -4,6 +4,24 @@
   var loader = document.getElementById('phantom-boot-loader');
   if (!loader) return;
 
+  // Skip the logo splash loader when returning seamlessly from the Studio (/work/)
+  // or when the caller explicitly requested a no-splash transition.
+  try {
+    var skip = window.sessionStorage && window.sessionStorage.getItem('cypher-skip-boot') === '1';
+    if (skip) window.sessionStorage.removeItem('cypher-skip-boot');
+    var ref = document.referrer || '';
+    var origin = (window.location && window.location.origin) || '';
+    var fromStudio = !!(origin && ref && (
+      ref.indexOf(origin + '/work') === 0 ||
+      ref.indexOf(origin + '/m/work') === 0
+    ));
+    if (skip || fromStudio) {
+      window.__pblReleased = true;
+      if (loader.parentNode) loader.parentNode.removeChild(loader);
+      return;
+    }
+  } catch (e) {}
+
   var bar = document.getElementById('pbl-progress-bar');
   var text = document.getElementById('pbl-percentage');
   var finished = false;
