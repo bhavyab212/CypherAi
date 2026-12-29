@@ -1,0 +1,23 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "<main class=\"wrap\" id=\"main\">",
+  "\r\n  <p class=\"crumbs\">",
+  "<a href=\"/\">",
+  "Home</a>",
+  " / CRM Integrations</p>",
+  "\r\n  <h1>",
+  "Seamless AI CRM Integrations That Connect Data to Revenue</h1>",
+  "\r\n  <p class=\"byline\">",
+  "By Priyansh Razz, Founder and AI automation specialist · Published 12 October 2026</p>",
+  "\r\n  <p class=\"lede\">",
+  "CypherAi designs and deploys custom AI CRM integrations that bridge the operational gap between frontline customer interactions and your central database. By connecting autonomous <a href=\"/voice-agents/\">",
+  "AI voice agents</a>",
+  " and multi-step messaging automations directly to HubSpot, Salesforce, GoHighLevel, Airtable, Notion, WhatsApp Business API, and Slack, we ensure every customer inquiry, phone call transcript, sentiment metric, and booked calendar event synchronizes instantly with zero manual intervention.</p>",
+  "\r\n  <div class=\"cta-row\">",
+  "\r\n    <a class=\"cta\" href=\"https://wa.me/919582440495\">",
+  "Book your discovery call</a>",
+  "\r\n    <a class=\"cta ghost\" href=\"/contact/\">",
+  "Explore custom integration</a>",
+  "\r\n  </div>",
+  "\r\n\r\n  ",
+].join('');

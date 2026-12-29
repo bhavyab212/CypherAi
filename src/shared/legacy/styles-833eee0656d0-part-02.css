@@ -1,0 +1,379 @@
+
+  .rstate-stat-desc {
+    font-size: 13px;
+    color: var(--rstate-text-sub);
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+
+  /* High Contrast Showcase Image Card */
+  .rstate-image-frame {
+    background: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 36px 0;
+    box-shadow: 0 24px 52px -12px rgba(18, 28, 45, 0.12), 0 0 1px 1px rgba(0, 0, 0, 0.04);
+  }
+  .rstate-image-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 22px;
+    background: #ffffff;
+    border-bottom: 1px solid #eef2f6;
+    font-size: 12px;
+    color: #717784;
+    font-family: ui-monospace, SFMono-Regular, monospace;
+  }
+  .rstate-topbar-dots { display: flex; gap: 7px; }
+  .rstate-dot-item { width: 10px; height: 10px; border-radius: 50%; background: #e2e8f0; }
+  .rstate-image-frame img { width: 100%; height: auto; display: block; }
+  .rstate-image-caption {
+    padding: 16px 22px;
+    font-size: 13px;
+    color: #525866;
+    background: #ffffff;
+    border-top: 1px solid #eef2f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  /* ========================================================
+     INTERACTIVE N8N WORKFLOW CANVAS SIMULATOR
+     ======================================================== */
+  .n8n-simulator-frame {
+    background: #ffffff;
+    border: 1px solid #e4e7ec;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 36px 0;
+    box-shadow: 0 18px 44px rgba(18, 28, 45, 0.08);
+  }
+  .n8n-sim-toolbar {
+    background: #fafbfc;
+    border-bottom: 1px solid #e4e7ec;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .n8n-crumb-path {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #344054;
+  }
+  .n8n-logo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ff5c35;
+    color: #ffffff;
+    padding: 3px 8px;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 11px;
+    font-family: ui-monospace, monospace;
+  }
+  .n8n-sim-actions { display: flex; align-items: center; gap: 10px; }
+  .n8n-run-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ff5c35;
+    color: #ffffff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255, 92, 53, 0.35);
+    transition: all 0.2s ease;
+  }
+  .n8n-run-btn:hover { background: #e0441e; transform: translateY(-1px); }
+  .n8n-run-btn:active { transform: translateY(1px); }
+  .n8n-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #edfcf2;
+    color: #0f7a36;
+    border: 1px solid #b7f4cb;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+
+  /* n8n Node Canvas */
+  .n8n-canvas-body {
+    background-color: #fcfcfd;
+    background-image: radial-gradient(#d0d5dd 1.2px, transparent 1.2px);
+    background-size: 20px 20px;
+    padding: 36px 24px;
+    overflow-x: auto;
+    position: relative;
+    min-height: 440px;
+  }
+  .n8n-nodes-row {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    min-width: 900px;
+    padding: 20px 10px;
+  }
+  .n8n-node-card {
+    background: #ffffff;
+    border: 1px solid #d0d5dd;
+    border-radius: 12px;
+    padding: 16px;
+    width: 210px;
+    box-shadow: 0 4px 12px rgba(16, 24, 40, 0.05);
+    position: relative;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .n8n-node-card:hover, .n8n-node-card.selected {
+    border-color: #ff5c35;
+    box-shadow: 0 10px 24px -4px rgba(255, 92, 53, 0.2), 0 0 0 2px rgba(255, 92, 53, 0.2);
+    transform: translateY(-3px);
+  }
+  .n8n-node-card.executing {
+    border-color: #25d366;
+    box-shadow: 0 0 0 3px rgba(37, 211, 102, 0.35);
+    animation: nodePulse 0.8s ease infinite alternate;
+  }
+  @keyframes nodePulse { 0% { transform: scale(1); } 100% { transform: scale(1.03); } }
+
+  .n8n-node-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .n8n-node-icon {
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 800;
+    color: #ffffff;
+    flex-shrink: 0;
+  }
+  .icon-meta { background: #1877f2; }
+  .icon-ai { background: #ff5c35; }
+  .icon-wa { background: #25d366; }
+  .icon-cal { background: #0284c7; }
+  .icon-crm { background: #ff7a59; }
+
+  .n8n-node-name { font-size: 13.5px; font-weight: 700; color: #101828; }
+  .n8n-node-type { font-size: 11px; color: #667085; }
+  .n8n-node-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #f2f4f7;
+    font-size: 11px;
+  }
+  .node-time { font-family: ui-monospace, monospace; color: #027a48; font-weight: 700; }
+  .node-status-check { color: #027a48; font-weight: 800; }
+  .n8n-connector-arrow { color: #98a2b3; font-size: 18px; font-weight: bold; flex-shrink: 0; }
+
+  /* n8n Live Execution Console Drawer */
+  .n8n-inspector-drawer {
+    background: #ffffff;
+    border-top: 1px solid #e4e7ec;
+    padding: 20px 24px;
+  }
+  .n8n-inspector-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .n8n-inspector-title { font-size: 14px; font-weight: 700; color: #101828; }
+  .n8n-console-tabs { display: flex; gap: 8px; }
+  .n8n-c-tab {
+    background: #f2f4f7;
+    border: 1px solid #e4e7ec;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #344054;
+    cursor: pointer;
+  }
+  .n8n-c-tab.active { background: #101828; color: #ffffff; border-color: #101828; }
+  .n8n-json-terminal {
+    background: #0f172a;
+    color: #94a3b8;
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-family: ui-monospace, monospace;
+    font-size: 12px;
+    line-height: 1.6;
+    max-height: 220px;
+    overflow-y: auto;
+  }
+
+  /* WhatsApp Interactive Simulator */
+  .rstate-wa-box {
+    background: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 36px 0;
+    box-shadow: 0 20px 48px -12px rgba(18, 28, 45, 0.12);
+  }
+  .rstate-wa-top {
+    background: #005c4b;
+    padding: 14px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #ffffff;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .rstate-wa-agent-info { display: flex; align-items: center; gap: 12px; }
+  .rstate-wa-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #005c4b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+  .rstate-wa-scenario-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .rstate-scenario-btn {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .rstate-scenario-btn:hover, .rstate-scenario-btn.active {
+    background: #ffffff;
+    color: #005c4b;
+    border-color: #ffffff;
+  }
+  .rstate-chat-scroll {
+    background: #efeae2;
+    background-image: radial-gradient(#d1d7db 1px, transparent 1px);
+    background-size: 20px 20px;
+    padding: 28px 24px;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .rstate-chat-bubble {
+    max-width: 78%;
+    padding: 12px 16px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  }
+  .rstate-chat-bubble.agent { background: #ffffff; color: #111b21; border-top-left-radius: 2px; }
+  .rstate-chat-bubble.user { background: #d9fdd3; color: #111b21; border-top-right-radius: 2px; }
+  .rstate-bubble-time { font-size: 10.5px; color: #667781; margin-top: 4px; text-align: right; font-family: ui-monospace, monospace; }
+  .rstate-pdf-attachment {
+    background: #f7f9fa;
+    border: 1px solid #e1e6ea;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* Comparison Table */
+  .rstate-compare-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 32px 0;
+    font-size: 14px;
+    background: #ffffff;
+    border: 1px solid #e4e7ec;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--rstate-clay-shadow);
+  }
+  .rstate-compare-table th, .rstate-compare-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #f2f4f7;
+    text-align: left;
+    vertical-align: top;
+  }
+  .rstate-compare-table th {
+    background: #fafbfc;
+    font-weight: 700;
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #344054;
+  }
+  .rstate-compare-table tr:last-child td { border-bottom: none; }
+  .rstate-compare-table td.highlight-cell {
+    background: #f4fbf7;
+    font-weight: 600;
+    color: #0f7a36;
+    border-left: 3px solid #25d366;
+  }
+
+  /* Claymorphic Quote Box */
+  .rstate-quote-box {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-left: 5px solid var(--rstate-primary);
+    border-radius: 16px;
+    padding: 28px 32px;
+    margin: 40px 0;
+    box-shadow: var(--rstate-clay-shadow);
+  }
+  .rstate-quote-text { font-size: 17.5px; line-height: 1.65; font-style: italic; color: #141824; margin-bottom: 16px; }
+  .rstate-quote-person { font-size: 14px; font-weight: 700; color: #141824; }
+  .rstate-quote-role { font-size: 12.5px; color: #667085; }
+
+  /* Claymorphic CTA Banner */
+  .rstate-cta-clay {
+    background: #141824;
+    color: #ffffff;
+    border-radius: 22px;
+    padding: 44px 38px;
+    margin: 48px 0 24px;
+    box-shadow: 0 24px 60px -12px rgba(20, 24, 36, 0.35);
+    position: relative;
+    overflow: hidden;
+  }
+  .rstate-cta-clay h3 { color: #ffffff; margin: 0 0 12px; font-size: 28px; }
+  .rstate-cta-clay p { color: #98a2b3; font-size: 15.5px; max-width: 680px; margin-bottom: 24px; }
+  .rstate-primary-clay-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25d366;
+    color: #0b141a;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14.5px;
+    padding: 13px 26px;
+    border-radius: 9999px;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+    transition: all 0.2s ease;
+  }

@@ -1,0 +1,22 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "<nav aria-label=\"Primary\">",
+  "\r\n      <a href=\"/\">",
+  "Home</a>",
+  "\r\n      <a href=\"/voice-agents/\">",
+  "Voice Agents</a>",
+  "\r\n      <a href=\"/workflows/\">",
+  "Workflows</a>",
+  "\r\n      <a href=\"/crm-integrations/\">",
+  "CRM</a>",
+  "\r\n      <a href=\"/work/\">",
+  "Work</a>",
+  "\r\n      <a href=\"/contact/\">",
+  "Contact</a>",
+  "\r\n      <a href=\"/seo/\" aria-current=\"page\">",
+  "SEO</a>",
+  "\r\n    </nav>",
+  "\r\n  </div>",
+  "\r\n</header>",
+  "\r\n\r\n",
+].join('');

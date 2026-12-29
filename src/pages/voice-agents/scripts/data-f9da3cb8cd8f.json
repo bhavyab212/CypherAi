@@ -1,0 +1,53 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.cypherai.in/#org",
+      "name": "CypherAi",
+      "alternateName": ["Cypher Ai", "CypherAI"],
+      "url": "https://www.cypherai.in/",
+      "logo": "https://www.cypherai.in/images/favicon.png",
+      "description": "CypherAi (cypherai.in) is an AI automation agency building voice agents, workflows, and CRM integrations.",
+      "founder": {
+        "@type": "Person",
+        "name": "Priyansh Razz",
+        "jobTitle": "Founder, AI automation specialist"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cypherai.in/voice-agents/#page",
+      "url": "https://www.cypherai.in/voice-agents/",
+      "name": "AI Voice Agents: 24/7 Smart Phone Callers | CypherAi",
+      "description": "CypherAi builds intelligent AI voice agents powered by GPT-4o, ElevenLabs & Twilio. Handle inbound calls and book appointments 24/7. Book a consult.",
+      "isPartOf": { "@id": "https://www.cypherai.in/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "AI Voice Agents",
+      "url": "https://www.cypherai.in/voice-agents/",
+      "provider": { "@id": "https://www.cypherai.in/#org" },
+      "description": "Custom AI voice agents engineered with GPT-4o, ElevenLabs, and Twilio for 24/7 inbound customer support, inquiry routing, and appointment booking.",
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cypherai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Voice Agents",
+          "item": "https://www.cypherai.in/voice-agents/"
+        }
+      ]
+    }
+  ]
+}

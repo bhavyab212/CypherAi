@@ -1,0 +1,70 @@
+[
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/document/001-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/voice-agents/scripts/runtime-5850f72a51eb.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/document/002-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/voice-agents/scripts/data-f9da3cb8cd8f.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/document/003-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-f09f15aa7d2e.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/document/004-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/header/005-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/nav/006-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/main/007-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/h2/008-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/h2/009-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/h2/010-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/h2/011-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/h2/012-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/h2/013-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/voice-agents/sections/footer/014-markup.mjs"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/document/001-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/crm-integrations/scripts/runtime-52a995b2b122.js"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/document/002-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/pages/crm-integrations/scripts/data-aa476703a5c4.json"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/document/003-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/legacy/styles-f09f15aa7d2e.css"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/document/004-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/header/005-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/nav/006-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/main/007-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/h2/008-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/h2/009-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/h2/010-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/h2/011-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/h2/012-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/h2/013-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/pages/crm-integrations/sections/footer/014-markup.mjs"
+  }
+]

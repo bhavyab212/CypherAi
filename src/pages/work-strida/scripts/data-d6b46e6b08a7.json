@@ -1,0 +1,59 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.cypherai.in/#org",
+      "name": "CypherAi",
+      "alternateName": ["Cypher Ai", "CypherAI"],
+      "url": "https://www.cypherai.in/",
+      "logo": "https://www.cypherai.in/images/favicon.png",
+      "description": "CypherAi (cypherai.in) is an AI automation agency building voice agents, workflows, and CRM integrations.",
+      "founder": {
+        "@type": "Person",
+        "name": "Priyansh Razz",
+        "jobTitle": "Founder, AI automation specialist"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cypherai.in/work/strida/#page",
+      "url": "https://www.cypherai.in/work/strida/",
+      "name": "RState Automation: Real Estate AI & n8n Pipeline | CypherAi",
+      "description": "CypherAi engineered RState Automation, an autonomous WhatsApp AI property concierge and n8n pipeline with 30-day client follow-up and scheduling.",
+      "isPartOf": { "@id": "https://www.cypherai.in/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "WhatsApp AI Concierge & n8n CRM Automation",
+      "url": "https://www.cypherai.in/workflows/",
+      "provider": { "@id": "https://www.cypherai.in/#org" },
+      "description": "Autonomous real estate WhatsApp AI concierge engine combining instant inquiry routing, automated site visit booking, 30-day follow-up cadences, and client check-ins.",
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cypherai.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://www.cypherai.in/work/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "RState Automation",
+          "item": "https://www.cypherai.in/work/strida/"
+        }
+      ]
+    }
+  ]
+}

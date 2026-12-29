@@ -1,0 +1,39 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.cypherai.in/#org",
+      "name": "CypherAi",
+      "alternateName": ["Cypher Ai", "CypherAI"],
+      "url": "https://www.cypherai.in/",
+      "logo": "https://www.cypherai.in/images/favicon.png",
+      "description": "CypherAi (cypherai.in) is an AI automation agency building voice agents, workflows, and CRM integrations.",
+      "founder": { "@type": "Person", "name": "Priyansh Razz", "jobTitle": "Founder, AI automation specialist" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cypherai.in/crm-integrations/#page",
+      "url": "https://www.cypherai.in/crm-integrations/",
+      "name": "AI CRM Integrations: HubSpot, Salesforce & GHL | CypherAi",
+      "description": "Connect AI voice agents and workflows to HubSpot, Salesforce, GoHighLevel & WhatsApp. Real-time bi-directional sync. Book your discovery call.",
+      "isPartOf": { "@id": "https://www.cypherai.in/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "AI CRM Integrations",
+      "url": "https://www.cypherai.in/crm-integrations/",
+      "provider": { "@id": "https://www.cypherai.in/#org" },
+      "description": "Seamless AI CRM integrations connecting AI voice callers, messaging automations, and core CRMs with real-time bi-directional sync.",
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.cypherai.in/" },
+        { "@type": "ListItem", "position": 2, "name": "CRM Integrations", "item": "https://www.cypherai.in/crm-integrations/" }
+      ]
+    }
+  ]
+}

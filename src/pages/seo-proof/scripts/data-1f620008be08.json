@@ -1,0 +1,22 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cypherai.in/seo/proof/#page",
+      "url": "https://www.cypherai.in/seo/proof/",
+      "name": "Proof & Methodology — SEO Claims Ledger | CypherAi",
+      "description": "How CypherAi verifies every SEO claim: ledger methodology, freshness SLAs, changelog, and verify links.",
+      "isPartOf": { "@id": "https://www.cypherai.in/#org" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.cypherai.in/" },
+        { "@type": "ListItem", "position": 2, "name": "AI SEO Services", "item": "https://www.cypherai.in/seo/" },
+        { "@type": "ListItem", "position": 3, "name": "Proof & Methodology", "item": "https://www.cypherai.in/seo/proof/" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "</SCRIPT>",
+  "\n<!-- cypher-phone:end -->",
+  "\r\n\r\n<title>",
+  "Book a Consultation — Cypher Ai</title>",
+  "\r\n<meta name=\"description\" content=\"Book a free consultation with Cypher Ai. Tell us about your workflows and we'll design the AI automation that fits.\">",
+  "\r\n<meta name=\"robots\" content=\"index, follow\">",
+  "\r\n<link rel=\"canonical\" href=\"https://www.cypherai.in/contact/\">",
+  "<meta property=\"og:url\" content=\"https://www.cypherai.in/contact/\">",
+  "\r\n<meta property=\"og:type\" content=\"website\">",
+  "\r\n<meta property=\"og:title\" content=\"Book a Consultation — Cypher Ai\">",
+  "\r\n<meta property=\"og:description\" content=\"Book a free consultation with Cypher Ai. Tell us about your workflows and we'll design the AI automation that fits.\">",
+  "\r\n<meta property=\"og:image\" content=\"https://www.cypherai.in/images/favicon.png\">",
+  "\r\n<meta name=\"twitter:card\" content=\"summary\">",
+  "\r\n<meta name=\"twitter:title\" content=\"Book a Consultation — Cypher Ai\">",
+  "\r\n<meta name=\"twitter:description\" content=\"Book a free consultation with Cypher Ai. Tell us about your workflows and we'll design the AI automation that fits.\">",
+  "\r\n<link rel=\"icon\" href=\"/images/favicon.png\">",
+  "\r\n\r\n<style>",
+].join('');

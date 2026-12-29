@@ -1,0 +1,20 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "</SCRIPT>",
+  "\n<!-- cypher-phone:end -->",
+  "\r\n\r\n\r\n<title>",
+  "AI CRM Integrations: HubSpot, Salesforce &amp; GHL | CypherAi</title>",
+  "\r\n<meta name=\"description\" content=\"Connect AI voice agents and workflows to HubSpot, Salesforce, GoHighLevel &amp; WhatsApp. Real-time bi-directional sync. Book your discovery call.\">",
+  "\r\n<meta name=\"robots\" content=\"index, follow\">",
+  "\r\n<link rel=\"canonical\" href=\"https://www.cypherai.in/crm-integrations/\">",
+  "<meta property=\"og:url\" content=\"https://www.cypherai.in/crm-integrations/\">",
+  "\r\n<meta property=\"og:type\" content=\"website\">",
+  "\r\n<meta property=\"og:title\" content=\"AI CRM Integrations: HubSpot, Salesforce &amp; GHL | CypherAi\">",
+  "\r\n<meta property=\"og:description\" content=\"Connect AI voice agents and workflows to HubSpot, Salesforce, GoHighLevel &amp; WhatsApp. Real-time bi-directional sync. Book your discovery call.\">",
+  "\r\n<meta property=\"og:image\" content=\"https://www.cypherai.in/images/og-cover.png\">",
+  "\r\n<meta name=\"twitter:card\" content=\"summary_large_image\">",
+  "\r\n<meta name=\"twitter:title\" content=\"AI CRM Integrations: HubSpot, Salesforce &amp; GHL | CypherAi\">",
+  "\r\n<meta name=\"twitter:description\" content=\"Connect AI voice agents and workflows to HubSpot, Salesforce, GoHighLevel &amp; WhatsApp. Real-time bi-directional sync. Book your discovery call.\">",
+  "\r\n<link rel=\"icon\" type=\"image/png\" href=\"/images/favicon.png\">",
+  "\r\n\r\n<script type=\"application/ld+json\">",
+].join('');

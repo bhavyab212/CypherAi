@@ -1,0 +1,75 @@
+
+/* Process 3D Cards & Badges */
+.framer-82m1nu {
+  height: auto !important;
+  min-height: 470px !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease !important;
+}
+
+.framer-82m1nu:hover {
+  transform: translateY(-6px) scale(1.02) !important;
+  box-shadow: 0px 0px 0px 8px rgba(255, 255, 255, 0.4), 16px 24px 32px 0px rgba(0, 0, 0, 0.12) !important;
+}
+
+.process-card-art-container {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2px 0 14px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.process-card-art-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.framer-82m1nu:hover .process-card-art-image {
+  transform: scale(1.05);
+}
+
+.process-step-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 14px;
+  border: 1px solid;
+  width: fit-content;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.pill-purple {
+  background-color: #FAF5FF;
+  color: #7E22CE;
+  border-color: #E9D5FF;
+}
+
+.pill-pink {
+  background-color: #FFF1F2;
+  color: #BE123C;
+  border-color: #FECDD3;
+}
+
+.pill-blue {
+  background-color: #EFF6FF;
+  color: #1D4ED8;
+  border-color: #BFDBFE;
+}
+
+.framer-3649hr .framer-mz1neb strong {
+  font-size: 26px !important;
+  font-weight: 800 !important;
+}

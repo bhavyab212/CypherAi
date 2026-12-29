@@ -1,0 +1,39 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.cypherai.in/#org",
+      "name": "CypherAi",
+      "alternateName": ["Cypher Ai", "CypherAI"],
+      "url": "https://www.cypherai.in/",
+      "logo": "https://www.cypherai.in/images/favicon.png",
+      "description": "CypherAi (cypherai.in) is an AI automation agency building voice agents, workflows, and CRM integrations.",
+      "founder": { "@type": "Person", "name": "Priyansh Razz", "jobTitle": "Founder, AI automation specialist" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.cypherai.in/workflows/#page",
+      "url": "https://www.cypherai.in/workflows/",
+      "name": "AI Workflow Automation: n8n & Make Systems | CypherAi",
+      "description": "CypherAi builds custom n8n and Make automation workflows that eliminate repetitive tasks and scale operations. Deploy in 2-4 weeks. Book a consult.",
+      "isPartOf": { "@id": "https://www.cypherai.in/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "AI Workflow Automation",
+      "url": "https://www.cypherai.in/workflows/",
+      "provider": { "@id": "https://www.cypherai.in/#org" },
+      "description": "Custom n8n and Make automation workflows, document extraction, event-driven webhooks, and enterprise integrations.",
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.cypherai.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Workflows", "item": "https://www.cypherai.in/workflows/" }
+      ]
+    }
+  ]
+}

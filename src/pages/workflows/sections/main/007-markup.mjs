@@ -1,0 +1,21 @@
+// Original page markup; assembly order is listed in the manifest.
+export default [
+  "<main class=\"wrap\" id=\"main\">",
+  "\r\n  <p class=\"crumbs\">",
+  "<a href=\"/\">",
+  "Home</a>",
+  " / AI Workflow Automation</p>",
+  "\r\n  <h1>",
+  "Custom AI Workflows That Eliminate Busywork and Accelerate Growth</h1>",
+  "\r\n  <p class=\"byline\">",
+  "By Priyansh Razz, Founder and AI automation specialist · Published 12 October 2026</p>",
+  "\r\n  <p class=\"lede\">",
+  "CypherAi engineers resilient, end-to-end automation pipelines using n8n, Make, custom Python and Node.js microservices, PostgreSQL, and REST/GraphQL APIs. We replace fragile no-code setups and repetitive manual operations with event-driven architectures that eliminate human error, streamline operations, and liberate high-value talent to focus on core business growth.</p>",
+  "\r\n  <div class=\"cta-row\">",
+  "\r\n    <a class=\"cta\" href=\"https://wa.me/919582440495\">",
+  "Book a free consultation</a>",
+  "\r\n    <a class=\"cta ghost\" href=\"/contact/\">",
+  "Map your workflows</a>",
+  "\r\n  </div>",
+  "\r\n\r\n  ",
+].join('');
