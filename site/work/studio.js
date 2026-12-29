@@ -1136,7 +1136,15 @@
   }
 
   function renderContact() {
-    var serviceOpts = ['AI Receptionist', 'AI Calling Agent', 'WhatsApp Automation', 'Workflow Automation', 'Custom CRM', 'Website Development', 'Custom AI Agents', 'Other'];
+    var serviceOpts = ['AI Automation', 'AI Agent / Chatbot', 'Chatbots & Dialogflow', 'Travel Voice & Chatbot AI Agent', 'Voice Agents', 'Voice AI & IVR (ElevenLabs)', 'Calling Agents (Twilio)', 'Custom Workflows', 'CRM & Tool Integration', 'AI SEO & GEO', 'UGC Ads Generator', 'Dashboard & Analytics', 'Full-stack Implementation', 'RAG / Knowledge Base AI', 'Custom Request', 'Not sure yet'];
+    var inIndia = false;
+    try { inIndia = Intl.DateTimeFormat().resolvedOptions().timeZone === 'Asia/Kolkata'; } catch (e) {}
+    var budgets = inIndia
+      ? ['Prefer not to say', 'Under ₹20,000', '₹20,000 - ₹50,000', '₹50,000 - ₹1,00,000', '₹1,00,000 - ₹3,00,000', '₹3,00,000+']
+      : ['Prefer not to say', 'Under $500', '$500 - $1,000', '$1,000 - $5,000', '$5,000 - $15,000', '$15,000+'];
+    var budgetHtml = budgets.map(function (value, index) {
+      return '<option value="' + (index ? esc(value) : '') + '">' + esc(value) + '</option>';
+    }).join('');
     if (state.contactService && serviceOpts.indexOf(state.contactService) === -1) {
       serviceOpts.unshift(state.contactService);
     }
@@ -1148,17 +1156,26 @@
     return (
       '<section class="studio-page studio-view">' +
         '<div class="studio-page__inner">' +
-          '<h1 class="studio-page__title">Start a Project</h1>' +
-          '<p class="studio-page__subtitle">Tell us what you want to automate or build. Fixed-price quote within 48 hours.</p>' +
+          '<h1 class="studio-page__title">Let’s build something that works smarter.</h1>' +
+          '<p class="studio-page__subtitle">Tell us what you’re working on. We’ll help you find a practical way forward.</p>' +
           '<div class="studio-accent-bar"></div>' +
           '<div class="studio-contact-grid">' +
             '<form class="studio-form-card" id="studio-contact-form" novalidate>' +
               '<div class="studio-form-row">' +
-                '<div class="studio-field"><label for="sc-name">Your name</label><input id="sc-name" name="name" type="text" placeholder="Priyansh Razz" required></div>' +
-                '<div class="studio-field"><label for="sc-email">Work email</label><input id="sc-email" name="email" type="email" placeholder="you@company.com" required></div>' +
+                '<div class="studio-field"><label for="sc-name">Your name</label><input id="sc-name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>' +
+                '<div class="studio-field"><label for="sc-email">Email</label><input id="sc-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>' +
               '</div>' +
-              '<div class="studio-field"><label for="sc-service">What are you looking to build?</label><select id="sc-service" name="service">' + optionsHtml + '</select></div>' +
-              '<div class="studio-field"><label for="sc-msg">Brief overview</label><textarea id="sc-msg" name="message" placeholder="Describe your current workflow, CRM stack, or bottleneck..." required></textarea></div>' +
+              '<div class="studio-form-row">' +
+                '<div class="studio-field"><label for="sc-company">Company (optional)</label><input id="sc-company" name="company" autocomplete="organization" placeholder="Company name"></div>' +
+                '<div class="studio-field"><label for="sc-phone">Phone / WhatsApp (optional)</label><input id="sc-phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210"></div>' +
+              '</div>' +
+              '<div class="studio-form-row">' +
+                '<div class="studio-field"><label for="sc-service">What do you need?</label><select id="sc-service" name="service">' + optionsHtml + '</select></div>' +
+                '<div class="studio-field"><label for="sc-budget">Budget (optional)</label><select id="sc-budget" name="budget">' + budgetHtml + '</select></div>' +
+              '</div>' +
+              '<div class="studio-field" id="sc-detail-wrap" hidden><label for="sc-detail">Describe your custom request (optional)</label><input id="sc-detail" name="serviceDetail" maxlength="200" placeholder="e.g. an AI recruiter that screens candidates on WhatsApp"></div>' +
+              '<div class="studio-field"><label for="sc-when">Best time for a call (optional)</label><input id="sc-when" name="preferredTime" type="datetime-local"></div>' +
+              '<div class="studio-field"><label for="sc-msg">What would you like to automate?</label><textarea id="sc-msg" name="message" placeholder="Tell us about the process, the tools you use today, and where time gets lost." required></textarea></div>' +
               '<p class="studio-form-error" id="sc-error" hidden></p>' +
               '<div class="studio-form-actions">' +
                 '<button type="submit" class="studio-cta-primary" data-channel="whatsapp">Send via WhatsApp ' + ICON.arrowRight + '</button>' +
@@ -1166,8 +1183,9 @@
               '</div>' +
             '</form>' +
             '<div class="studio-contact-card">' +
-              '<h3>Direct Channels</h3>' +
-              '<p>Prefer to jump straight into a conversation? Reach founder Priyansh Razz directly on WhatsApp or email.</p>' +
+              '<h3>Get in touch</h3>' +
+              '<p>Tell us what you\'re trying to automate. We\'ll map the workflow, show you what\'s realistic, and follow up with a concrete plan - no obligation.</p>' +
+              '<p>Founder-led · Replies within 24 hours<br>Practical scope first - we start where the time is actually lost.</p>' +
               '<a class="studio-contact-link" href="' + WHATSAPP_BASE + '" target="_blank" rel="noopener noreferrer">' + ICON.phone + '<span>WhatsApp: +91 95824 40495</span></a>' +
               '<a class="studio-contact-link" href="mailto:' + EMAIL + '">' + ICON.mail + '<span>' + EMAIL + '</span></a>' +
             '</div>' +
@@ -1291,26 +1309,46 @@
     var err = root.querySelector('#sc-error');
     var emailBtn = root.querySelector('#sc-email-btn');
 
+    var serviceField = form.elements.namedItem('service');
+    var detailWrap = root.querySelector('#sc-detail-wrap');
+    function updateDetail() {
+      detailWrap.hidden = serviceField.value !== 'Custom Request';
+    }
+    serviceField.addEventListener('change', updateDetail);
+    updateDetail();
+
     function readFields() {
-      var name = form.name.value.trim();
-      var email = form.email.value.trim();
-      var service = form.service.value.trim();
-      var message = form.message.value.trim();
-      if (!name || !email || !message) {
-        err.textContent = 'Please complete your name, email, and project overview.';
-        err.hidden = false;
-        return null;
-      }
-      err.hidden = true;
-      return { name: name, email: email, service: service, message: message };
+      function value(name) { return form.elements.namedItem(name).value.trim(); }
+      var data = {
+        name: value('name'), email: value('email'), company: value('company'),
+        phone: value('phone'), service: value('service'), budget: value('budget'),
+        serviceDetail: serviceField.value === 'Custom Request' ? value('serviceDetail') : '',
+        preferredTime: value('preferredTime'), message: value('message')
+      };
+      if (data.name.length < 2) err.textContent = 'Please tell us your name.';
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)) err.textContent = 'Enter a valid email address.';
+      else if (data.message.length < 10) err.textContent = 'A sentence or two about the work, please.';
+      else { err.hidden = true; return data; }
+      err.hidden = false;
+      return null;
+    }
+
+    function formatInquiry(data) {
+      var lines = ['Name: ' + data.name, 'Email: ' + data.email];
+      if (data.company) lines.push('Company: ' + data.company);
+      if (data.phone) lines.push('Phone / WhatsApp: ' + data.phone);
+      lines.push('Service: ' + data.service);
+      if (data.serviceDetail) lines.push('Custom request: ' + data.serviceDetail);
+      if (data.budget) lines.push('Budget: ' + data.budget);
+      if (data.preferredTime) lines.push('Best time for a call: ' + data.preferredTime);
+      return lines.join('\n') + '\n\n' + data.message;
     }
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var data = readFields();
       if (!data) return;
-      var text = 'Hi Cypher AI,\nName: ' + data.name + '\nEmail: ' + data.email + '\nService: ' + data.service + '\n\n' + data.message;
-      window.open(WHATSAPP_BASE + '?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+      window.open(WHATSAPP_BASE + '?text=' + encodeURIComponent('Hi Cypher AI,\n' + formatInquiry(data)), '_blank', 'noopener,noreferrer');
     });
 
     if (emailBtn) {
@@ -1318,8 +1356,7 @@
         var data = readFields();
         if (!data) return;
         var subject = 'Cypher AI Studio Inquiry: ' + data.service;
-        var body = 'Name: ' + data.name + '\nEmail: ' + data.email + '\nService: ' + data.service + '\n\n' + data.message;
-        window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(formatInquiry(data));
       });
     }
   }

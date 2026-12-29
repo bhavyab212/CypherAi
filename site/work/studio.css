@@ -2973,6 +2973,10 @@ img {
   margin-bottom: 16px;
 }
 
+.studio-field[hidden] {
+  display: none;
+}
+
 .studio-field label {
   font-size: 13px;
   font-weight: 600;
