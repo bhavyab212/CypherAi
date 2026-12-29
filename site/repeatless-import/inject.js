@@ -259,6 +259,9 @@
     });
   }
 
+  let resolveSectionsReady;
+  window.__cypherSectionsReady = new Promise((resolve) => { resolveSectionsReady = resolve; });
+
   async function inject() {
     try {
       const [res, res2, res3, res4] = await Promise.all([
@@ -273,9 +276,14 @@
       intro2Html = await res4.text();
     } catch (e) {
       console.error("Failed to fetch repeatless-import section:", e);
+      resolveSectionsReady();
       return;
     }
-    place(html, antimetalHtml, whatWeDoHtml, intro2Html);
+    try {
+      place(html, antimetalHtml, whatWeDoHtml, intro2Html);
+    } finally {
+      resolveSectionsReady();
+    }
 
     // Fonts/late-decoding images finishing after the initial refresh can
     // still shift section heights slightly; a couple of follow-up refreshes
