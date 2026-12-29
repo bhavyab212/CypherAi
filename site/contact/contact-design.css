@@ -47,7 +47,7 @@ body { background:#f7f8f4; color:var(--ink); }
 .field label .opt-hint { color:#8c978e; }
 .card input:not([type=hidden]),.card select,.card textarea,.card .pick { min-height:46px; background-color:#f8faf7; border:1px solid #e1e9e0; border-radius:10px; box-shadow:none; font-size:13px; }
 .card textarea { min-height:108px; }
-.card input::placeholder,.card textarea::placeholder { color:#98a29a; }
+.card input::placeholder,.card textarea::placeholder { color:#98a29a; font-weight:400; opacity:1; }
 .card input:focus,.card select:focus,.card textarea:focus,.card .pick:focus-visible,.card .pick[aria-expanded=true] { background-color:#fff; border-color:#87b89a; box-shadow:0 0 0 3px #dcefe1; }
 .card .pick__logo { box-shadow:none; border:1px solid #edf1ec; }
 .actions { margin-top:24px; }
