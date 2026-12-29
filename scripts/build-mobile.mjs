@@ -191,6 +191,13 @@ function desktopWithGuard(page) {
   return injectAfterHeadStart(clean, desktopGuard(mobilePath));
 }
 
+// Avoid touching identical outputs. This keeps repeated builds idempotent and
+// prevents needless contention with editors and indexers on Windows.
+function writeIfChanged(file, content) {
+  if (existsSync(file) && readFileSync(file, "utf8") === content) return;
+  writeFileSync(file, content);
+}
+
 const check = process.argv.includes("--check");
 let failed = 0;
 
@@ -207,12 +214,11 @@ for (const page of PAGES) {
   }
   const out = mirrorFor(page);
   mkdirSync(path.dirname(mirrorFile), { recursive: true });
-  writeFileSync(mirrorFile, out);
+  writeIfChanged(mirrorFile, out);
   console.log("BUILT   " + page.mirror);
 
-  // Desktop guard written back idempotently: always rebuilt from pristine
-  // HEAD + guard block, so re-runs never accumulate edits.
-  writeFileSync(path.join(site, page.src), desktopWithGuard(page));
+  // Rebuild the guard from the working-tree desktop source without accumulating edits.
+  writeIfChanged(path.join(site, page.src), desktopWithGuard(page));
 }
 if (check) {
   console.log(failed ? ("\n" + failed + " page(s) DRIFTED") : "\nAll mirrors identical to desktop (outside injected blocks).");
