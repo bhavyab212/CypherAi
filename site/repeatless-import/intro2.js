@@ -1358,6 +1358,7 @@
       section.classList.add("in-portal", "has-scroll-motion");
 
       const copyEl = section.querySelector(".n3-copy");
+      const supportEl = section.querySelector(".n3-support");
       const heroGrid = section.querySelector(".n3-hero-grid");
       const mobCards = section.querySelectorAll(".n3-stage-list .n3-stage-card");
       const portalCenter = { cx: 655, cy: 450 };
@@ -1490,10 +1491,11 @@
 
           // Act 2 (0.25 -> 0.44): Editorial settle into crisp resting core
           const restBeat = easeOutCubic(clamp((prog - 0.25) / 0.19));
-          if (copyEl) {
+          if (copyEl || supportEl) {
             const copyY = (1 - restBeat) * 14;
-            copyEl.style.transform =
-              restBeat >= 0.999 ? "none" : `translate3d(0, ${copyY.toFixed(2)}px, 0)`;
+            const copyTransform = restBeat >= 0.999 ? "none" : `translate3d(0, ${copyY.toFixed(2)}px, 0)`;
+            if (copyEl) copyEl.style.transform = copyTransform;
+            if (supportEl) supportEl.style.transform = copyTransform;
           }
           const visSettleScale = 0.975 + 0.025 * restBeat;
           const visSettleY = (1 - restBeat) * 14;
