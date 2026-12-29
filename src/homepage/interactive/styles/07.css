@@ -1,0 +1,5 @@
+
+@media (prefers-reduced-motion:reduce) {
+  .rl-global__next { transition:none; }
+  .rl-global--touring .rl-global__city[aria-pressed=true]::after { animation:none; }
+}

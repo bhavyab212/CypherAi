@@ -1,0 +1,378 @@
+/* ============================================================
+   Repeatless import — Globe + Solutions sections
+   Ported from repeatless_9a57.vercel.app (GlobeSection.tsx,
+   SolutionsSection.tsx + SolutionsSection.module.css)
+   ============================================================ */
+
+/* Native "Here's how it works" section removed at user request —
+   its cards used fixed-pixel rotate/translate transforms that
+   clipped on narrow viewports and had no working replacement. */
+#process { display: none !important; }
+
+/* Native nav hamburger menu icon removed at user request. */
+.framer-yqymta { display: none !important; }
+
+/* Native "Hello!" intro section replaced at user request — its floating
+   skill pills used fixed-pixel absolute positions (broke on narrow
+   viewports) and the section read as small/sparse; see intro2.css. */
+#intro { display: none !important; }
+
+/* Native experience timeline table hidden at user request */
+.framer-7gltf0, #experience { display: none !important; }
+
+/* "Book a Discovery Call" CTA + FAQ block removed at user request — the page
+   should end at the "Let's Connect" footer. The CTA button, the
+   "Or, email me at ..." line and every FAQ row all live inside this one
+   #faq wrapper, so a single rule covers the whole block. */
+#faq { display: none !important; }
+
+/* Native "Our Projects / Recent Case Studies" (#work) section removed at user
+   request; the top recent-work ticker showcase (.framer-cyj4wy) replaces it
+   between the Antimetal "How It Works" section and the About Me section. */
+#work,
+.framer-cny4qx {
+  display: none !important;
+}
+
+.framer-uf72o .framer-cyj4wy {
+  order: 10 !important;
+  padding-top: 120px !important;
+  padding-bottom: 0 !important;
+}
+@media (max-width: 1439.98px) {
+  .framer-uf72o .framer-cyj4wy {
+    padding-top: 56px !important;
+  }
+}
+@media (max-width: 809.98px) {
+  .framer-uf72o .framer-cyj4wy {
+    padding-top: 40px !important;
+  }
+}
+
+.framer-uf72o .framer-rfr8c4 {
+  order: 20 !important;
+}
+
+/* Email (@) icon removed from the footer social row at user request. This is
+   the "At" icon slot specifically — the other mailto link in the footer
+   (.framer-1610r1m-container) is the "Book a free intro call" CTA button, so
+   it must stay. X, LinkedIn and Instagram are untouched. */
+.framer-1gnn4kr-container { display: none !important; }
+
+.framer-1ttr2a3 {
+  justify-content: flex-start !important;
+  place-content: flex-start !important;
+  height: auto !important;
+  gap: 1.5rem !important;
+}
+.framer-1xfuprx {
+  height: auto !important;
+  width: 100% !important;
+  flex: 1 0 auto !important;
+}
+.framer-lnjdja {
+  max-width: 100% !important;
+  width: 100% !important;
+  flex: 1 0 auto !important;
+}
+
+
+@font-face {
+  font-family: "RL Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2") format("woff2");
+}
+@font-face {
+  font-family: "RL Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "RL Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "RL Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "RL Poppins";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "RL Poppins";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1xlFQ.woff2") format("woff2");
+}
+@font-face {
+  font-family: "RL Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggexSg.woff2") format("woff2");
+}
+
+.rl-import, .rl-import * , .rl-import *::before, .rl-import *::after {
+  box-sizing: border-box;
+}
+.rl-import {
+  font-family: "RL Manrope", ui-sans-serif, system-ui, sans-serif;
+  width: 100%;
+  max-width: 100vw;
+  min-width: 0;
+  white-space: normal;
+}
+.rl-import * {
+  white-space: normal;
+}
+.rl-import h1, .rl-import h2, .rl-import h3, .rl-import p {
+  margin: 0;
+}
+
+/* ---------------------------------------------------------
+   Globe section
+   --------------------------------------------------------- */
+.rl-globe {
+  position: relative;
+  width: 100%;
+  max-width: 100vw;
+  min-width: 0;
+  overflow: hidden;
+  background-color: #050608;
+  color: #fff;
+  user-select: none;
+}
+@media (min-width: 1180px) {
+  .rl-globe { min-height: 100vh; }
+}
+
+.rl-globe__fade-top {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 12rem;
+  background: linear-gradient(to bottom, #f4f1ec 0%, rgba(244, 241, 236, 0.75) 25%, rgba(5, 6, 8, 0.5) 70%, #050608 100%);
+  background: linear-gradient(to bottom in oklab, #f4f1ec 0%, rgba(244, 241, 236, 0.6) 30%, #050608 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+.rl-globe__fade-bottom {
+  position: absolute;
+  top: 12rem; left: 0; right: 0; bottom: 0;
+  background: #050608;
+  z-index: 0;
+}
+.rl-globe__radial {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 70% 42%, rgba(255,255,255,0.08) 0, rgba(255,255,255,0.025) 28%, rgba(0,0,0,0) 55%),
+    linear-gradient(180deg, transparent 0%, #09090b 48%, #030304 100%);
+}
+.rl-globe__grid {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0.03;
+  background-image:
+    linear-gradient(to right, #fff 1px, transparent 1px),
+    linear-gradient(to bottom, #fff 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(to bottom, transparent 0%, transparent 2rem, #000 8rem);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, transparent 2rem, #000 8rem);
+}
+
+.rl-globe__wrap {
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0;
+}
+@media (min-width: 640px) {
+  .rl-globe__wrap { padding: 5rem 0; }
+}
+@media (min-width: 1180px) {
+  .rl-globe__wrap { min-height: 100vh; padding: 7rem 0; }
+}
+
+.rl-globe__container {
+  position: relative;
+  z-index: 10;
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1440px;
+  padding-inline: 1.25rem;
+}
+@media (min-width: 640px) { .rl-globe__container { padding-inline: 1.5rem; } }
+@media (min-width: 768px) { .rl-globe__container { padding-inline: 2.5rem; } }
+@media (min-width: 1024px) { .rl-globe__container { padding-inline: 4rem; } }
+
+.rl-globe__grid-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2.5rem;
+}
+@media (min-width: 1180px) {
+  .rl-globe__grid-layout { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4rem; }
+}
+
+.rl-globe__text-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+}
+@media (min-width: 1024px) { .rl-globe__text-col { grid-column: span 6 / span 6; } }
+@media (min-width: 1180px) { .rl-globe__text-col { grid-column: span 5 / span 5; } }
+
+.rl-globe__badge-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rl-globe__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.7);
+}
+@media (min-width: 640px) { .rl-globe__eyebrow { font-size: 0.875rem; } }
+.rl-globe__eyebrow svg { width: 1rem; height: 1rem; flex: none; }
+
+.rl-globe__title {
+  font-size: 1.875rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: #fff;
+  filter: drop-shadow(0 20px 50px rgba(0, 0, 0, 0.55));
+}
+@media (min-width: 640px) { .rl-globe__title { font-size: 2.25rem; } }
+@media (min-width: 768px) { .rl-globe__title { font-size: clamp(2.75rem, 4.4vw, 3.25rem); } }
+.rl-globe__title-sub { color: rgba(255, 255, 255, 0.72); }
+
+.rl-globe__regions {
+  margin-top: 0.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 36rem;
+  gap: 0.75rem;
+}
+@media (min-width: 640px) {
+  .rl-globe__regions { margin-top: 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.rl-globe__region-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.07);
+  padding: 0.875rem;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+@media (min-width: 640px) { .rl-globe__region-card { padding: 1rem; } }
+
+.rl-globe__region-dot {
+  margin-top: 0.25rem;
+  height: 0.625rem;
+  width: 0.625rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.36);
+}
+.rl-globe__region-info { min-width: 0; }
+.rl-globe__region-name {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #fff;
+}
+.rl-globe__region-city { font-weight: 500; color: rgba(255, 255, 255, 0.42); }
+
+.rl-globe__stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (min-width: 1024px) { .rl-globe__stage { grid-column: span 6 / span 6; } }
+@media (min-width: 1180px) { .rl-globe__stage { grid-column: span 7 / span 7; } }
+
+.rl-globe__orb {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: min(90vw, 560px);
+  user-select: none;
+}
+
+.rl-globe__labels {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  height: 100%;
+  width: 100%;
+}
+.rl-globe__label {
+  position: absolute;
+  top: 0;
+  width: max-content;
+  pointer-events: none;
+  transition: all 0.5s;
+  opacity: 0;
+  filter: blur(4px);
+  transform: translate(-50%, -50%) scale(0.95);
+}
+.rl-globe__label-pill {
+  border-radius: 4px;
+  background-color: #111116;
+  padding: 3px 6px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #fff;
+  text-transform: uppercase;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+}
+@media (min-width: 640px) { .rl-globe__label-pill { font-size: 10px; } }
+
+.rl-globe__canvas {
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+  border-radius: 50%;
+  touch-action: none;
+  display: block;
+}

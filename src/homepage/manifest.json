@@ -1,0 +1,510 @@
+[
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/01-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/01-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/02-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/02-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/03-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/03-structured-data.json"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/04-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/01.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/02.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/03.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/04.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/05.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/06.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/07.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/fonts/08.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/05-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/styles/02-breakpoints.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/06-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/01.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/02.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/03.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/04.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/05.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/06.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/07.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/08.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/09.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/10.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/11.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/12.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/13.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/14.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/15.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/16.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/17.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/18.css"
+  },
+  {
+    "type": "raw",
+    "path": "src/shared/framer/layout/19.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/07-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/styles/04-overrides.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/08-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/styles/05-overrides.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/09-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/styles/06-overrides.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/10-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/04-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/11-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/05-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/12-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/styles/07-page-background.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/13-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/styles/08-page-background.css"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/document-head/14-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/hero/15-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/hero/15-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/hero/15-markup-part-03.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/hero/15-markup-part-04.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/recent-work/16-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/recent-work/16-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/original-intro/17-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/original-intro/17-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/original-intro/17-markup-part-03.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-03.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-04.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-05.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-06.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/process/18-markup-part-07.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/work/19-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/work/19-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/about-founder/20-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/faq/21-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/faq/21-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/faq/21-markup-part-03.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/contact-anchor/22-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/overlay/23-markup-part-01.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/overlay/23-markup-part-02.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/overlay/23-markup-part-03.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/overlay/23-markup-part-04.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/overlay/23-markup-part-05.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/overlay/23-markup-part-06.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/24-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/06-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/25-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/07-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/26-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/08-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/27-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/09-appear-animations.json"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/28-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/10-breakpoints.json"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/29-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/11-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/30-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/12-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/31-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/13-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/32-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/14-handover.json"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/template-overlay/33-markup.mjs"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/34-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/15-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/35-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/16-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/36-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/17-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/37-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/18-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/38-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/19-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/39-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/20-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/40-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/21-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/41-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/22-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/42-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/23-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/43-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/24-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/44-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/25-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/45-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/26-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/46-markup.mjs"
+  },
+  {
+    "type": "raw",
+    "path": "src/homepage/scripts/27-runtime.js"
+  },
+  {
+    "type": "module",
+    "path": "src/homepage/sections/svg-definitions/47-markup.mjs"
+  }
+]

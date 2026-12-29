@@ -1,0 +1,18 @@
+[
+  {
+    "source": "src/homepage/sections/intro2/injected-markup.mjs",
+    "output": "site/repeatless-import/intro2-section.html"
+  },
+  {
+    "source": "src/homepage/sections/what-we-do/injected-markup.mjs",
+    "output": "site/repeatless-import/whatwedo-section.html"
+  },
+  {
+    "source": "src/homepage/sections/features/injected-markup.mjs",
+    "output": "site/repeatless-import/antimetal-section.html"
+  },
+  {
+    "source": "src/homepage/sections/globe-and-solutions/injected-markup.mjs",
+    "output": "site/repeatless-import/section.html"
+  }
+]
