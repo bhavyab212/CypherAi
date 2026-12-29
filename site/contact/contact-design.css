@@ -1,0 +1,110 @@
+/* Contact page: a quiet editorial canvas for the existing consultation form. */
+:root { --ink:#17201e; --ink-soft:#646d68; --ink-faint:#7a837d; --neu-bg:#f7f8f5; --accent:#c1e4ce; --accent-2:#397e5f; }
+body { background:#f7f8f4; color:var(--ink); }
+.orbs { display:none; }
+.wrap { max-width:1190px; padding:24px 32px 100px; }
+.nav { min-height:46px; margin-bottom:0; gap:20px; }
+.brand { background:#17201e; color:#fff; box-shadow:none; border:0; padding:10px 16px 10px 10px; }
+.brand:hover { box-shadow:none; }
+.brand img { border-radius:50%; background:#fff; }
+.nav__back { font-size:12px; font-weight:600; color:#5e6b64; white-space:nowrap; }
+.nav__back:hover { color:#18261f; }
+.contact-intro { text-align:center; padding:94px 0 82px; }
+.contact-intro__badge { display:inline-flex; align-items:center; gap:8px; padding:7px 12px; border:1px solid #d8e1d9; border-radius:999px; background:#fff; color:#4b6d59; font-size:10px; font-weight:750; letter-spacing:.13em; }
+.contact-intro__badge:before { content:""; width:6px; height:6px; border-radius:50%; background:#54a278; }
+.contact-intro h1 { margin:24px auto 18px; font-size:clamp(42px,5.8vw,76px); line-height:1.04; letter-spacing:-.06em; font-weight:750; }
+.contact-intro h1 em { color:#7d9c88; font-style:normal; }
+.contact-intro p { margin:0 auto; color:#6e7871; font-size:15px; line-height:1.7; max-width:480px; }
+.grid { align-items:start; gap:48px; }
+@media (min-width:940px) { .grid { grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:72px; } }
+.grid > div:first-child { min-width:0; }
+.eyebrow { padding:0; margin:0 0 15px; background:none; border:0; box-shadow:none; backdrop-filter:none; color:#4e8563; font-size:10px; letter-spacing:.12em; }
+.eyebrow:before { width:6px; height:6px; box-shadow:0 0 0 4px #e0efe4; }
+.contact-heading { margin:0 0 14px; font-family:"CN Manrope",system-ui,sans-serif; font-size:clamp(30px,3.3vw,42px); line-height:1.15; letter-spacing:-.045em; }
+.lede { color:#6a756d; font-size:14px; max-width:44ch; line-height:1.75; margin-bottom:24px; }
+.points { gap:13px; }
+.points li { grid-template-columns:30px 1fr; gap:11px; font-size:12px; line-height:1.5; }
+.points .ic { width:30px; height:30px; border:1px solid #dce6dd; border-radius:10px; background:#edf4ed; box-shadow:none; color:#598368; }
+.points li:hover .ic { box-shadow:none; }
+.points svg { width:15px; height:15px; }
+.alt { margin-top:25px; padding-top:22px; font-size:12px; border-color:#e3e9e1; }
+.alt a { padding:7px 13px; border:1px solid #dce6dc; background:#fff; box-shadow:none; font-size:12px; }
+.alt a:hover { box-shadow:0 5px 14px #1e392014; }
+.contact-globe { position:relative; height:310px; overflow:hidden; margin-top:34px; border:1px solid #dbe7dc; border-radius:20px; background:linear-gradient(145deg,#edf5ec,#f8faf5 70%); }
+.contact-globe__meta { position:absolute; z-index:1; top:18px; left:19px; right:19px; display:flex; justify-content:space-between; color:#72907a; font-size:9px; font-weight:750; letter-spacing:.09em; pointer-events:none; }
+.contact-globe__canvas { display:block; width:100%; height:100%; cursor:grab; touch-action:pan-y; }
+.contact-globe__canvas:active { cursor:grabbing; }
+.contact-globe__canvas:focus-visible { outline:2px solid #397e5f; outline-offset:-5px; border-radius:20px; }
+.contact-globe__caption { position:absolute; bottom:18px; left:20px; color:#708679; font-size:11px; pointer-events:none; }
+.card { border:1px solid #e0e8df; border-radius:20px; background:#fff; padding:clamp(24px,3vw,38px); box-shadow:0 18px 60px rgba(40,70,46,.055); backdrop-filter:none; }
+.contact-form-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; padding-bottom:21px; margin-bottom:25px; border-bottom:1px solid #e8ede7; }
+.contact-form-heading span:first-child { color:#76907c; font-size:9px; font-weight:750; letter-spacing:.12em; }
+.contact-form-heading h2 { margin:6px 0 0; font-family:"CN Manrope",system-ui,sans-serif; font-size:23px; letter-spacing:-.035em; line-height:1.25; }
+.contact-form-heading__arrow { display:grid; place-items:center; width:36px; height:36px; border-radius:50%; background:#eff5ef; color:#537861; font-size:19px; }
+.fields { gap:17px; }
+.field { gap:7px; }
+.field label { font-size:11px; font-weight:700; color:#404d43; letter-spacing:.01em; }
+.field label .opt-hint { color:#8c978e; }
+.card input:not([type=hidden]),.card select,.card textarea,.card .pick { min-height:46px; background-color:#f8faf7; border:1px solid #e1e9e0; border-radius:10px; box-shadow:none; font-size:13px; }
+.card textarea { min-height:108px; }
+.card input::placeholder,.card textarea::placeholder { color:#98a29a; }
+.card input:focus,.card select:focus,.card textarea:focus,.card .pick:focus-visible,.card .pick[aria-expanded=true] { background-color:#fff; border-color:#87b89a; box-shadow:0 0 0 3px #dcefe1; }
+.card .pick__logo { box-shadow:none; border:1px solid #edf1ec; }
+.actions { margin-top:24px; }
+.card .btn { background:#193b2b; color:#fff; border:0; box-shadow:none; border-radius:10px; min-height:48px; }
+.card .btn:hover { background:#28543b; box-shadow:none; }
+.card .note { color:#829087; font-size:11px; }
+@media(max-width:939px) { .contact-intro { padding:75px 0 54px; } .grid { max-width:680px; margin:auto; gap:32px; } .contact-globe { height:275px; } }
+@media(max-width:700px) { .wrap { padding:20px 20px 90px; } .nav { flex-wrap:wrap; justify-content:flex-start; gap:12px 16px; } .brand { margin-right:auto; } .nav__back { font-size:11px; } .contact-intro { padding:66px 0 48px; } .contact-intro h1 { font-size:clamp(38px,10vw,58px); } .contact-intro p { font-size:14px; } .contact-globe { height:235px; } .card { padding:24px 20px; } }
+@media(prefers-reduced-motion:reduce) { .contact-globe__canvas { scroll-behavior:auto; } }
+
+/* Keep the consultation controls close to the top of the page. */
+.wrap { padding-top:16px; padding-bottom:32px; }
+.contact-intro { padding:22px 0 24px; }
+.contact-intro__badge { padding:4px 10px; font-size:9px; }
+.contact-intro h1 { margin:9px auto 7px; font-size:clamp(30px,3.3vw,46px); line-height:1.08; }
+.contact-intro h1 br { display:none; }
+.contact-intro h1 em::before { content:" "; white-space:pre; }
+.contact-intro p { max-width:none; font-size:13px; line-height:1.45; }
+.grid { gap:32px; }
+@media (min-width:940px) {
+  .grid { gap:clamp(32px,5vw,66px); }
+  .card { padding:20px 26px; }
+  .contact-form-heading { padding-bottom:11px; margin-bottom:12px; }
+  .contact-form-heading h2 { font-size:20px; margin-top:3px; }
+  .fields { gap:9px; }
+  .field { gap:3px; }
+  .card input:not([type=hidden]), .card select, .card .pick { min-height:42px; padding-top:7px; padding-bottom:7px; }
+  .card .pick__logo { width:27px; height:27px; }
+  .card textarea { min-height:68px; padding-top:9px; padding-bottom:9px; }
+  .actions { margin-top:12px; }
+  .card .btn { min-height:42px; padding:9px 18px; font-size:13px; }
+  .eyebrow { margin-bottom:9px; }
+  .contact-heading { font-size:32px; margin-bottom:8px; }
+  .lede { margin-bottom:14px; line-height:1.55; }
+  .points { gap:7px; }
+  .alt { margin-top:14px; padding-top:12px; }
+  .contact-globe { height:clamp(150px,24vh,215px); margin-top:16px; }
+}
+@media (max-width:939px) {
+  .contact-intro { padding:28px 0; }
+  .contact-intro h1 { font-size:clamp(30px,5.5vw,42px); }
+  .grid { gap:24px; }
+  .contact-globe { height:210px; margin-top:20px; }
+}
+@media (max-width:700px) {
+  .wrap { padding:16px 18px 48px; }
+  .contact-intro { padding:32px 0 24px; }
+  .contact-intro h1 { font-size:clamp(29px,8vw,40px); }
+  .contact-intro p { font-size:13px; }
+  .grid { display:flex; flex-direction:column; gap:0; }
+  .grid > div:first-child { display:contents; }
+  .grid > .card { order:1; width:100%; margin-top:20px; padding:20px 18px; }
+  .contact-globe { order:2; width:100%; height:200px; }
+  .contact-heading { font-size:29px; margin-bottom:8px; }
+  .lede { margin-bottom:14px; line-height:1.55; }
+  .points { gap:7px; }
+  .alt { margin-top:14px; padding-top:12px; }
+  .contact-form-heading { margin-bottom:16px; padding-bottom:14px; }
+  .fields { gap:12px; }
+}
