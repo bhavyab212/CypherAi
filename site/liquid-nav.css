@@ -1,0 +1,64 @@
+.cypher-liquid-nav {
+  position: fixed;
+  z-index: 9998;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2px;
+  padding: 6px;
+  border: 1px solid rgba(255,255,255,.62);
+  border-radius: 999px;
+  background: rgba(235,245,250,.42);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.85), inset 0 0 0 1px rgba(255,255,255,.22), 0 12px 32px -14px rgba(0,40,90,.5), 0 2px 6px rgba(0,40,90,.12);
+  -webkit-backdrop-filter: blur(16px) saturate(1.3) brightness(1.08);
+  backdrop-filter: blur(16px) saturate(1.3) brightness(1.08);
+  isolation: isolate;
+  font-family: Inter, system-ui, sans-serif;
+}
+.cypher-liquid-nav__drop {
+  position: absolute;
+  z-index: -1;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  width: var(--liquid-width, 0px);
+  transform: translateX(var(--liquid-x, 6px));
+  border-radius: 999px;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.95), transparent 70%), rgba(255,255,255,.48);
+  box-shadow: inset 0 1px 2px rgba(255,255,255,.95), inset 0 -2px 5px rgba(49,165,211,.3), 0 1px 8px rgba(43,161,207,.3);
+  transition: transform .55s cubic-bezier(.22,1,.36,1), width .55s cubic-bezier(.22,1,.36,1);
+  pointer-events: none;
+}
+.cypher-liquid-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  color: rgba(11,19,43,.7);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.cypher-liquid-nav a:hover,.cypher-liquid-nav a[aria-current="location"] { color: #0b132b; }
+.cypher-liquid-nav a:focus-visible { outline: 2px solid #00a2ff; outline-offset: 2px; }
+.cypher-liquid-nav svg { width: 19px; height: 19px; flex: none; transition: transform .45s cubic-bezier(.3,1.6,.5,1); }
+.cypher-liquid-nav a[aria-current="location"] svg { transform: translateY(-1px) scale(1.08); }
+.cypher-liquid-nav a:active svg { transform: scale(.88); }
+@media (max-width: 809px) {
+  .cypher-liquid-nav { top: auto; bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .cypher-liquid-nav a { width: 44px; padding: 0; }
+  .cypher-liquid-nav a span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { .cypher-liquid-nav__drop,.cypher-liquid-nav svg,.cypher-liquid-nav a { transition: none; } }
+
+@media (min-width: 810px) {
+  #wwd-section, #about, #about-1 { scroll-margin-top: 100px; }
+}
