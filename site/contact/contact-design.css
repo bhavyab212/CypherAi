@@ -4,8 +4,8 @@ body { background:#f7f8f4; color:var(--ink); }
 .orbs { display:none; }
 .wrap { max-width:1190px; padding:24px 32px 100px; }
 .nav { min-height:46px; margin-bottom:0; gap:20px; }
-.brand { background:#17201e; color:#fff; box-shadow:none; border:0; padding:10px 16px 10px 10px; }
-.brand:hover { box-shadow:none; }
+.brand { background:transparent; color:var(--ink); box-shadow:none; border:0; padding:0; -webkit-backdrop-filter:none; backdrop-filter:none; }
+.brand:hover { box-shadow:none; transform:none; }
 .brand img { border-radius:50%; background:#fff; }
 .nav__back { font-size:12px; font-weight:600; color:#5e6b64; white-space:nowrap; }
 .nav__back:hover { color:#18261f; }
@@ -49,7 +49,7 @@ body { background:#f7f8f4; color:var(--ink); }
 .field label .opt-hint { color:#8c978e; }
 .card input:not([type=hidden]),.card select,.card textarea,.card .pick { min-height:46px; background-color:#f8faf7; border:1px solid #e1e9e0; border-radius:10px; box-shadow:none; font-size:13px; }
 .card textarea { min-height:108px; }
-.card input::placeholder,.card textarea::placeholder { color:#98a29a; font-weight:400; opacity:1; }
+.card input::placeholder,.card textarea::placeholder { color:#849087; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; font-weight:300; opacity:1; text-shadow:none; }
 /* Small line icons support the field labels without replacing them. */
 .card input#f-name,.card input#f-email,.card input#f-company,.card input#f-phone {
   padding-left:40px;
